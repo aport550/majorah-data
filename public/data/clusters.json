@@ -1,15 +1,15 @@
 {
-  "cluster_count_target": 154,
+  "cluster_count_target": 153,
   "min_cluster_size_target": 4,
   "max_cluster_size_target": 12,
   "ticker_count_used": 1223,
-  "cluster_count": 153,
+  "cluster_count": 154,
   "solution_quality": {
     "min_size_found": 4,
     "max_size_found": 12,
-    "balance_penalty": 1253.0,
-    "cohesion_penalty": 83.00159091734768,
-    "cluster_count": 153,
+    "balance_penalty": 1283.0,
+    "cohesion_penalty": 82.82350663090273,
+    "cluster_count": 154,
     "hard_rule_satisfied": true
   },
   "clusters": [
@@ -40,12 +40,12 @@
         "AA",
         "BHP",
         "CENX",
-        "ERO",
         "FCX",
         "HBM",
-        "MT",
+        "RBOT",
         "RIO",
         "SCCO",
+        "SCOP",
         "TECK",
         "TGB",
         "VALE"
@@ -77,13 +77,13 @@
       "members": [
         "ABBNY",
         "BBEU",
-        "ERII",
         "EWG",
         "EWJ",
         "FLAU",
         "IEUR",
         "KYCCF",
         "SIEGY",
+        "VNM",
         "VWO",
         "VXUS",
         "VYMI"
@@ -92,25 +92,6 @@
     {
       "cluster_rank": 5,
       "cluster_id": 5,
-      "size": 12,
-      "members": [
-        "ABNB",
-        "DASH",
-        "FMQQ",
-        "MELI",
-        "PYPL",
-        "SE",
-        "SHOP",
-        "TOST",
-        "TTD",
-        "U",
-        "UBER",
-        "XYZ"
-      ]
-    },
-    {
-      "cluster_rank": 6,
-      "cluster_id": 6,
       "size": 12,
       "members": [
         "ABT",
@@ -125,6 +106,25 @@
         "SYK",
         "XLV",
         "ZTS"
+      ]
+    },
+    {
+      "cluster_rank": 6,
+      "cluster_id": 6,
+      "size": 12,
+      "members": [
+        "ACA",
+        "AMT",
+        "DOC",
+        "INVH",
+        "O",
+        "PLD",
+        "PSA",
+        "RYN",
+        "VICI",
+        "VNQ",
+        "WELL",
+        "WY"
       ]
     },
     {
@@ -208,18 +208,18 @@
       "cluster_id": 11,
       "size": 12,
       "members": [
-        "AG",
-        "CDE",
-        "EMOTF",
-        "EU",
-        "EXK",
-        "FSM",
-        "HL",
-        "IE",
-        "PAAS",
-        "PPTA",
-        "SLVR",
-        "SVM"
+        "AFK",
+        "EPHE",
+        "EPI",
+        "EWM",
+        "EZA",
+        "FLSA",
+        "INDA",
+        "KSA",
+        "SFFLY",
+        "THD",
+        "TUR",
+        "UAE"
       ]
     },
     {
@@ -284,6 +284,25 @@
       "cluster_id": 15,
       "size": 12,
       "members": [
+        "ALB",
+        "BATT",
+        "EART",
+        "ERO",
+        "EU",
+        "GSM",
+        "IE",
+        "ILIT",
+        "LAR",
+        "LIT",
+        "REMX",
+        "SQM"
+      ]
+    },
+    {
+      "cluster_rank": 16,
+      "cluster_id": 16,
+      "size": 12,
+      "members": [
         "AMAT",
         "ASML",
         "CHPX",
@@ -299,41 +318,22 @@
       ]
     },
     {
-      "cluster_rank": 16,
-      "cluster_id": 16,
+      "cluster_rank": 17,
+      "cluster_id": 17,
       "size": 12,
       "members": [
         "AME",
         "EMR",
+        "ERII",
         "FTV",
         "IDCC",
         "ITRI",
         "J",
-        "JBTM",
         "LECO",
         "NDSN",
         "PH",
         "ROK",
         "TEL"
-      ]
-    },
-    {
-      "cluster_rank": 17,
-      "cluster_id": 17,
-      "size": 12,
-      "members": [
-        "AMT",
-        "CIVI",
-        "DOC",
-        "INVH",
-        "O",
-        "PLD",
-        "PSA",
-        "RYN",
-        "VICI",
-        "VNQ",
-        "WELL",
-        "WY"
       ]
     },
     {
@@ -361,9 +361,9 @@
       "size": 12,
       "members": [
         "APP",
-        "CPNG",
         "JEPQ",
         "MYO",
+        "NTDOY",
         "QQQ",
         "QQQI",
         "QQQM",
@@ -377,25 +377,6 @@
     {
       "cluster_rank": 20,
       "cluster_id": 20,
-      "size": 12,
-      "members": [
-        "ARM",
-        "ASX",
-        "BZAI",
-        "DTCR",
-        "EWT",
-        "EWY",
-        "HIMX",
-        "INOD",
-        "SFTBY",
-        "TELO",
-        "TSM",
-        "XAIX"
-      ]
-    },
-    {
-      "cluster_rank": 21,
-      "cluster_id": 21,
       "size": 12,
       "members": [
         "BABA",
@@ -413,8 +394,8 @@
       ]
     },
     {
-      "cluster_rank": 22,
-      "cluster_id": 22,
+      "cluster_rank": 21,
+      "cluster_id": 21,
       "size": 12,
       "members": [
         "BAC",
@@ -432,8 +413,8 @@
       ]
     },
     {
-      "cluster_rank": 23,
-      "cluster_id": 23,
+      "cluster_rank": 22,
+      "cluster_id": 22,
       "size": 12,
       "members": [
         "BLDR",
@@ -451,8 +432,8 @@
       ]
     },
     {
-      "cluster_rank": 24,
-      "cluster_id": 24,
+      "cluster_rank": 23,
+      "cluster_id": 23,
       "size": 12,
       "members": [
         "BUG",
@@ -470,8 +451,8 @@
       ]
     },
     {
-      "cluster_rank": 25,
-      "cluster_id": 25,
+      "cluster_rank": 24,
+      "cluster_id": 24,
       "size": 12,
       "members": [
         "CCJ",
@@ -489,27 +470,8 @@
       ]
     },
     {
-      "cluster_rank": 26,
-      "cluster_id": 26,
-      "size": 12,
-      "members": [
-        "CORT",
-        "EIS",
-        "FIP",
-        "IMMR",
-        "KRKNF",
-        "NANC",
-        "PLUR",
-        "SPY",
-        "SPYI",
-        "VOO",
-        "VT",
-        "VTI"
-      ]
-    },
-    {
-      "cluster_rank": 27,
-      "cluster_id": 27,
+      "cluster_rank": 25,
+      "cluster_id": 25,
       "size": 12,
       "members": [
         "DGRO",
@@ -527,8 +489,8 @@
       ]
     },
     {
-      "cluster_rank": 28,
-      "cluster_id": 28,
+      "cluster_rank": 26,
+      "cluster_id": 26,
       "size": 12,
       "members": [
         "ETHD",
@@ -546,26 +508,26 @@
       ]
     },
     {
-      "cluster_rank": 29,
-      "cluster_id": 29,
+      "cluster_rank": 27,
+      "cluster_id": 27,
       "size": 11,
       "members": [
         "ABAT",
         "CRML",
         "ELVR",
+        "FMET",
         "IPX",
         "MP",
         "NB",
         "REXC",
-        "SFFLY",
         "TMC",
         "USAR",
         "XNDU"
       ]
     },
     {
-      "cluster_rank": 30,
-      "cluster_id": 30,
+      "cluster_rank": 28,
+      "cluster_id": 28,
       "size": 11,
       "members": [
         "ABBV",
@@ -578,12 +540,30 @@
         "NVS",
         "PFE",
         "SNY",
-        "VERS"
+        "VRAR"
       ]
     },
     {
-      "cluster_rank": 31,
-      "cluster_id": 31,
+      "cluster_rank": 29,
+      "cluster_id": 29,
+      "size": 11,
+      "members": [
+        "ABCL",
+        "ABSI",
+        "ADCT",
+        "ALLO",
+        "CRBU",
+        "FATE",
+        "HUMA",
+        "NNOX",
+        "PARRO.PA",
+        "POWW",
+        "SANA"
+      ]
+    },
+    {
+      "cluster_rank": 30,
+      "cluster_id": 30,
       "size": 11,
       "members": [
         "ADBE",
@@ -600,8 +580,8 @@
       ]
     },
     {
-      "cluster_rank": 32,
-      "cluster_id": 32,
+      "cluster_rank": 31,
+      "cluster_id": 31,
       "size": 11,
       "members": [
         "ADI",
@@ -618,26 +598,8 @@
       ]
     },
     {
-      "cluster_rank": 33,
-      "cluster_id": 33,
-      "size": 11,
-      "members": [
-        "AEYE",
-        "ARKK",
-        "ARKW",
-        "BETR",
-        "MBLY",
-        "ORAN",
-        "POET",
-        "SYM",
-        "ULTY",
-        "YMAX",
-        "ZSPC"
-      ]
-    },
-    {
-      "cluster_rank": 34,
-      "cluster_id": 34,
+      "cluster_rank": 32,
+      "cluster_id": 32,
       "size": 11,
       "members": [
         "AMRC",
@@ -654,14 +616,14 @@
       ]
     },
     {
-      "cluster_rank": 35,
-      "cluster_id": 35,
+      "cluster_rank": 33,
+      "cluster_id": 33,
       "size": 11,
       "members": [
         "AMRN",
         "AVUV",
         "BBIO",
-        "BITF",
+        "BTAI",
         "IWM",
         "LCTX",
         "MDGL",
@@ -672,8 +634,26 @@
       ]
     },
     {
-      "cluster_rank": 36,
-      "cluster_id": 36,
+      "cluster_rank": 34,
+      "cluster_id": 34,
+      "size": 11,
+      "members": [
+        "ARKQ",
+        "ARKX",
+        "GILT",
+        "GSAT",
+        "IRDM",
+        "LQDA",
+        "MVIS",
+        "PRNT",
+        "UFO",
+        "VERI",
+        "VSAT"
+      ]
+    },
+    {
+      "cluster_rank": 35,
+      "cluster_id": 35,
       "size": 11,
       "members": [
         "ARQQ",
@@ -690,8 +670,8 @@
       ]
     },
     {
-      "cluster_rank": 37,
-      "cluster_id": 37,
+      "cluster_rank": 36,
+      "cluster_id": 36,
       "size": 11,
       "members": [
         "BITO",
@@ -708,8 +688,8 @@
       ]
     },
     {
-      "cluster_rank": 38,
-      "cluster_id": 38,
+      "cluster_rank": 37,
+      "cluster_id": 37,
       "size": 11,
       "members": [
         "CME",
@@ -726,8 +706,8 @@
       ]
     },
     {
-      "cluster_rank": 39,
-      "cluster_id": 39,
+      "cluster_rank": 38,
+      "cluster_id": 38,
       "size": 11,
       "members": [
         "COP",
@@ -744,26 +724,96 @@
       ]
     },
     {
+      "cluster_rank": 39,
+      "cluster_id": 39,
+      "size": 11,
+      "members": [
+        "CORT",
+        "FIP",
+        "IMMR",
+        "KRKNF",
+        "NANC",
+        "SPY",
+        "SPYI",
+        "SVXY",
+        "VOO",
+        "VT",
+        "VTI"
+      ]
+    },
+    {
       "cluster_rank": 40,
       "cluster_id": 40,
       "size": 11,
       "members": [
-        "EME",
-        "ETN",
-        "FIX",
-        "GEV",
-        "GOP",
-        "JCI",
-        "NVT",
-        "PWR",
-        "TT",
-        "VRT",
-        "WRTBY"
+        "CPNG",
+        "FMQQ",
+        "GDRX",
+        "MELI",
+        "PYPL",
+        "SE",
+        "SHOP",
+        "TOST",
+        "TTD",
+        "U",
+        "XYZ"
       ]
     },
     {
       "cluster_rank": 41,
       "cluster_id": 41,
+      "size": 11,
+      "members": [
+        "FBIN",
+        "KVUE",
+        "LPX",
+        "MAS",
+        "MNRO",
+        "OC",
+        "RKT",
+        "SWK",
+        "UWMC",
+        "WFG",
+        "WHR"
+      ]
+    },
+    {
+      "cluster_rank": 42,
+      "cluster_id": 42,
+      "size": 10,
+      "members": [
+        "AAPL",
+        "ADYEY",
+        "AMZN",
+        "GOOGL",
+        "LOGI",
+        "META",
+        "MSFT",
+        "PINS",
+        "RACE",
+        "SNAP"
+      ]
+    },
+    {
+      "cluster_rank": 43,
+      "cluster_id": 43,
+      "size": 10,
+      "members": [
+        "ACLS",
+        "ARAY",
+        "CGNX",
+        "IPGP",
+        "MBLY",
+        "NOVT",
+        "PERF",
+        "RMBS",
+        "SYM",
+        "VECO"
+      ]
+    },
+    {
+      "cluster_rank": 44,
+      "cluster_id": 44,
       "size": 10,
       "members": [
         "ADP",
@@ -779,25 +829,59 @@
       ]
     },
     {
-      "cluster_rank": 42,
-      "cluster_id": 42,
+      "cluster_rank": 45,
+      "cluster_id": 45,
       "size": 10,
       "members": [
-        "ALB",
-        "BATT",
-        "EART",
-        "GSM",
-        "ILIT",
-        "LAR",
-        "LIT",
-        "REMX",
-        "SBLK",
-        "SQM"
+        "AEYE",
+        "ARKK",
+        "ARKW",
+        "BETR",
+        "CRCL",
+        "HOVR",
+        "INOD",
+        "KSCP",
+        "ULTY",
+        "YMAX"
       ]
     },
     {
-      "cluster_rank": 43,
-      "cluster_id": 43,
+      "cluster_rank": 46,
+      "cluster_id": 46,
+      "size": 10,
+      "members": [
+        "AG",
+        "CDE",
+        "EMOTF",
+        "EXK",
+        "FSM",
+        "HL",
+        "PAAS",
+        "PPTA",
+        "SLVR",
+        "SVM"
+      ]
+    },
+    {
+      "cluster_rank": 47,
+      "cluster_id": 47,
+      "size": 10,
+      "members": [
+        "AI",
+        "AXON",
+        "BILL",
+        "DT",
+        "GENI",
+        "IOT",
+        "NNDM",
+        "PATH",
+        "PLTR",
+        "RSKD"
+      ]
+    },
+    {
+      "cluster_rank": 48,
+      "cluster_id": 48,
       "size": 10,
       "members": [
         "AR",
@@ -813,12 +897,12 @@
       ]
     },
     {
-      "cluster_rank": 44,
-      "cluster_id": 44,
+      "cluster_rank": 49,
+      "cluster_id": 49,
       "size": 10,
       "members": [
         "ARBE",
-        "BLFS",
+        "CRNX",
         "FIGR",
         "FUBO",
         "HIMS",
@@ -830,25 +914,8 @@
       ]
     },
     {
-      "cluster_rank": 45,
-      "cluster_id": 45,
-      "size": 10,
-      "members": [
-        "ARKQ",
-        "ARKX",
-        "BFLY",
-        "GSAT",
-        "IRD",
-        "LQDA",
-        "MVIS",
-        "PRNT",
-        "UFO",
-        "VERI"
-      ]
-    },
-    {
-      "cluster_rank": 46,
-      "cluster_id": 46,
+      "cluster_rank": 50,
+      "cluster_id": 50,
       "size": 10,
       "members": [
         "ARLP",
@@ -864,8 +931,42 @@
       ]
     },
     {
-      "cluster_rank": 47,
-      "cluster_id": 47,
+      "cluster_rank": 51,
+      "cluster_id": 51,
+      "size": 10,
+      "members": [
+        "ASTS",
+        "BKSY",
+        "LUNR",
+        "PL",
+        "POET",
+        "RDW",
+        "RKLB",
+        "SPCX",
+        "VOYG",
+        "ZSPC"
+      ]
+    },
+    {
+      "cluster_rank": 52,
+      "cluster_id": 52,
+      "size": 10,
+      "members": [
+        "ASX",
+        "DTCR",
+        "EWT",
+        "EWY",
+        "HIMX",
+        "QXO",
+        "SNGX",
+        "TE",
+        "TSM",
+        "XAIX"
+      ]
+    },
+    {
+      "cluster_rank": 53,
+      "cluster_id": 53,
       "size": 10,
       "members": [
         "AVAV",
@@ -881,25 +982,8 @@
       ]
     },
     {
-      "cluster_rank": 48,
-      "cluster_id": 48,
-      "size": 10,
-      "members": [
-        "AXON",
-        "BILL",
-        "DT",
-        "ESTC",
-        "FROG",
-        "FSLY",
-        "NXXT",
-        "RSKD",
-        "TENB",
-        "VRNS"
-      ]
-    },
-    {
-      "cluster_rank": 49,
-      "cluster_id": 49,
+      "cluster_rank": 54,
+      "cluster_id": 54,
       "size": 10,
       "members": [
         "BE",
@@ -915,25 +999,8 @@
       ]
     },
     {
-      "cluster_rank": 50,
-      "cluster_id": 50,
-      "size": 10,
-      "members": [
-        "BHVN",
-        "DYN",
-        "ERJ",
-        "GENB",
-        "IDYA",
-        "IMNM",
-        "MGX",
-        "PRAX",
-        "PRME",
-        "RNA"
-      ]
-    },
-    {
-      "cluster_rank": 51,
-      "cluster_id": 51,
+      "cluster_rank": 55,
+      "cluster_id": 55,
       "size": 10,
       "members": [
         "BLOX",
@@ -944,13 +1011,13 @@
         "IREN",
         "MARA",
         "RIOT",
-        "SNTI",
-        "STCE"
+        "STCE",
+        "TATT"
       ]
     },
     {
-      "cluster_rank": 52,
-      "cluster_id": 52,
+      "cluster_rank": 56,
+      "cluster_id": 56,
       "size": 10,
       "members": [
         "CC",
@@ -966,8 +1033,8 @@
       ]
     },
     {
-      "cluster_rank": 53,
-      "cluster_id": 53,
+      "cluster_rank": 57,
+      "cluster_id": 57,
       "size": 10,
       "members": [
         "CHD",
@@ -983,8 +1050,8 @@
       ]
     },
     {
-      "cluster_rank": 54,
-      "cluster_id": 54,
+      "cluster_rank": 58,
+      "cluster_id": 58,
       "size": 10,
       "members": [
         "CI",
@@ -994,14 +1061,14 @@
         "HUM",
         "IHF",
         "MOH",
-        "RAYS",
+        "SGMO",
         "UNH",
         "UNHG"
       ]
     },
     {
-      "cluster_rank": 55,
-      "cluster_id": 55,
+      "cluster_rank": 59,
+      "cluster_id": 59,
       "size": 10,
       "members": [
         "CRH",
@@ -1017,83 +1084,19 @@
       ]
     },
     {
-      "cluster_rank": 56,
-      "cluster_id": 56,
-      "size": 9,
-      "members": [
-        "ABCL",
-        "BGM",
-        "CAI",
-        "DNA",
-        "GH",
-        "MRNA",
-        "NTRA",
-        "POWW",
-        "TEM"
-      ]
-    },
-    {
-      "cluster_rank": 57,
-      "cluster_id": 57,
-      "size": 9,
-      "members": [
-        "ACLS",
-        "ARAY",
-        "CGNX",
-        "ESI",
-        "GNRC",
-        "IPGP",
-        "NOVT",
-        "RMBS",
-        "VECO"
-      ]
-    },
-    {
-      "cluster_rank": 58,
-      "cluster_id": 58,
-      "size": 9,
-      "members": [
-        "AFK",
-        "EPHE",
-        "EWM",
-        "EZA",
-        "FLSA",
-        "KSA",
-        "SCOP",
-        "THD",
-        "UAE"
-      ]
-    },
-    {
-      "cluster_rank": 59,
-      "cluster_id": 59,
-      "size": 9,
-      "members": [
-        "APD",
-        "BAX",
-        "BDX",
-        "HON",
-        "IFF",
-        "ITW",
-        "LIN",
-        "MMM",
-        "RMD"
-      ]
-    },
-    {
       "cluster_rank": 60,
       "cluster_id": 60,
       "size": 9,
       "members": [
-        "ASTS",
-        "BKSY",
-        "LUNR",
-        "PL",
-        "RDW",
-        "RKLB",
-        "SNGX",
-        "SPCX",
-        "VOYG"
+        "ABEV",
+        "BAK",
+        "BBD",
+        "BDORY",
+        "BSBR",
+        "EWZ",
+        "INTR",
+        "LND",
+        "PBR"
       ]
     },
     {
@@ -1101,15 +1104,15 @@
       "cluster_id": 61,
       "size": 9,
       "members": [
-        "AZ",
-        "CRCL",
-        "HOVR",
-        "KSCP",
-        "LEU",
-        "NNE",
-        "OKLO",
-        "SMR",
-        "XE"
+        "BCE",
+        "EWC",
+        "KDP",
+        "MCD",
+        "MNST",
+        "RY",
+        "SBUX",
+        "TD",
+        "TMHC"
       ]
     },
     {
@@ -1117,15 +1120,15 @@
       "cluster_id": 62,
       "size": 9,
       "members": [
-        "BCE",
-        "EPI",
-        "EWC",
-        "INDA",
-        "MCD",
-        "RY",
-        "SBUX",
-        "TD",
-        "TUR"
+        "BEPC",
+        "BINC",
+        "BTDPY",
+        "EMB",
+        "HYG",
+        "NLY",
+        "ORA",
+        "PSMMY",
+        "TWODY"
       ]
     },
     {
@@ -1133,15 +1136,15 @@
       "cluster_id": 63,
       "size": 9,
       "members": [
-        "BEPC",
-        "BINC",
-        "EMB",
-        "GAMB",
-        "HYG",
-        "NLY",
-        "ORA",
-        "RKT",
-        "UWMC"
+        "BITF",
+        "CAG",
+        "CALM",
+        "FLO",
+        "GIS",
+        "HRL",
+        "KHC",
+        "SJM",
+        "VITL"
       ]
     },
     {
@@ -1165,6 +1168,22 @@
       "cluster_id": 65,
       "size": 9,
       "members": [
+        "EME",
+        "ETN",
+        "FIX",
+        "GEV",
+        "JCI",
+        "NVT",
+        "PWR",
+        "TT",
+        "VRT"
+      ]
+    },
+    {
+      "cluster_rank": 66,
+      "cluster_id": 66,
+      "size": 9,
+      "members": [
         "FANUY",
         "GLCR",
         "HMC",
@@ -1177,53 +1196,8 @@
       ]
     },
     {
-      "cluster_rank": 66,
-      "cluster_id": 66,
-      "size": 8,
-      "members": [
-        "ABEV",
-        "BAK",
-        "BBD",
-        "BDORY",
-        "BSBR",
-        "EWZ",
-        "LND",
-        "PBR"
-      ]
-    },
-    {
       "cluster_rank": 67,
       "cluster_id": 67,
-      "size": 8,
-      "members": [
-        "ABSI",
-        "ADCT",
-        "ALLO",
-        "CRBU",
-        "FATE",
-        "RLAY",
-        "SANA",
-        "SMMT"
-      ]
-    },
-    {
-      "cluster_rank": 68,
-      "cluster_id": 68,
-      "size": 8,
-      "members": [
-        "ACA",
-        "AWK",
-        "DGX",
-        "DLR",
-        "EQIX",
-        "EXC",
-        "FE",
-        "PPL"
-      ]
-    },
-    {
-      "cluster_rank": 69,
-      "cluster_id": 69,
       "size": 8,
       "members": [
         "ACGL",
@@ -1233,12 +1207,27 @@
         "CB",
         "STZ",
         "TAP",
-        "TMHC"
+        "TECH"
       ]
     },
     {
-      "cluster_rank": 70,
-      "cluster_id": 70,
+      "cluster_rank": 68,
+      "cluster_id": 68,
+      "size": 8,
+      "members": [
+        "ACN",
+        "DOX",
+        "IBM",
+        "INFY",
+        "IT",
+        "MMS",
+        "RELX",
+        "SAP"
+      ]
+    },
+    {
+      "cluster_rank": 69,
+      "cluster_id": 69,
       "size": 8,
       "members": [
         "ADM",
@@ -1252,8 +1241,8 @@
       ]
     },
     {
-      "cluster_rank": 71,
-      "cluster_id": 71,
+      "cluster_rank": 70,
+      "cluster_id": 70,
       "size": 8,
       "members": [
         "AGX",
@@ -1267,23 +1256,8 @@
       ]
     },
     {
-      "cluster_rank": 72,
-      "cluster_id": 72,
-      "size": 8,
-      "members": [
-        "AI",
-        "DUOL",
-        "FIG",
-        "IOT",
-        "NNDM",
-        "PATH",
-        "PLTR",
-        "ZETA"
-      ]
-    },
-    {
-      "cluster_rank": 73,
-      "cluster_id": 73,
+      "cluster_rank": 71,
+      "cluster_id": 71,
       "size": 8,
       "members": [
         "AMD",
@@ -1297,23 +1271,8 @@
       ]
     },
     {
-      "cluster_rank": 74,
-      "cluster_id": 74,
-      "size": 8,
-      "members": [
-        "APO",
-        "AXSM",
-        "BX",
-        "INSM",
-        "KKR",
-        "PRCT",
-        "PSNL",
-        "TMDX"
-      ]
-    },
-    {
-      "cluster_rank": 75,
-      "cluster_id": 75,
+      "cluster_rank": 72,
+      "cluster_id": 72,
       "size": 8,
       "members": [
         "APTV",
@@ -1327,8 +1286,38 @@
       ]
     },
     {
-      "cluster_rank": 76,
-      "cluster_id": 76,
+      "cluster_rank": 73,
+      "cluster_id": 73,
+      "size": 8,
+      "members": [
+        "ARM",
+        "BOTZ",
+        "CDZI",
+        "IBOT",
+        "NXXT",
+        "ROBO",
+        "SFTBY",
+        "XPON"
+      ]
+    },
+    {
+      "cluster_rank": 74,
+      "cluster_id": 74,
+      "size": 8,
+      "members": [
+        "ARVN",
+        "CYTK",
+        "EWTX",
+        "KYMR",
+        "NRIX",
+        "PRAX",
+        "PSTG",
+        "RLAY"
+      ]
+    },
+    {
+      "cluster_rank": 75,
+      "cluster_id": 75,
       "size": 8,
       "members": [
         "ATI",
@@ -1337,8 +1326,23 @@
         "DRS",
         "ESLT",
         "FTAI",
-        "SAND",
-        "VSEC"
+        "VSEC",
+        "VTLE"
+      ]
+    },
+    {
+      "cluster_rank": 76,
+      "cluster_id": 76,
+      "size": 8,
+      "members": [
+        "AWK",
+        "DGX",
+        "DLR",
+        "EQIX",
+        "EXC",
+        "FE",
+        "MMC",
+        "PPL"
       ]
     },
     {
@@ -1346,34 +1350,19 @@
       "cluster_id": 77,
       "size": 8,
       "members": [
-        "BASFY",
-        "BTDPY",
-        "HSBC",
-        "PSMMY",
-        "SAN",
-        "STLA",
-        "TWODY",
-        "VEOEY"
-      ]
-    },
-    {
-      "cluster_rank": 78,
-      "cluster_id": 78,
-      "size": 8,
-      "members": [
         "BBAI",
         "BTDR",
         "CORZ",
-        "CRNX",
         "CRWV",
+        "CTRA",
         "NBIS",
         "SERV",
         "WULF"
       ]
     },
     {
-      "cluster_rank": 79,
-      "cluster_id": 79,
+      "cluster_rank": 78,
+      "cluster_id": 78,
       "size": 8,
       "members": [
         "BIIB",
@@ -1382,43 +1371,28 @@
         "LLY",
         "NVO",
         "REGN",
-        "SGMO",
+        "SNTI",
         "VRTX"
       ]
     },
     {
-      "cluster_rank": 80,
-      "cluster_id": 80,
+      "cluster_rank": 79,
+      "cluster_id": 79,
       "size": 8,
       "members": [
         "BNGO",
         "DDD",
         "JMIA",
         "KOPN",
-        "KVUE",
+        "MYNZ",
         "SSYS",
         "VUZI",
         "XMTR"
       ]
     },
     {
-      "cluster_rank": 81,
-      "cluster_id": 81,
-      "size": 8,
-      "members": [
-        "BOTZ",
-        "CDZI",
-        "HUMA",
-        "IBOT",
-        "MYNZ",
-        "NNOX",
-        "ROBO",
-        "XPON"
-      ]
-    },
-    {
-      "cluster_rank": 82,
-      "cluster_id": 82,
+      "cluster_rank": 80,
+      "cluster_id": 80,
       "size": 8,
       "members": [
         "BP",
@@ -1432,8 +1406,8 @@
       ]
     },
     {
-      "cluster_rank": 83,
-      "cluster_id": 83,
+      "cluster_rank": 81,
+      "cluster_id": 81,
       "size": 8,
       "members": [
         "BSM",
@@ -1447,58 +1421,13 @@
       ]
     },
     {
-      "cluster_rank": 84,
-      "cluster_id": 84,
-      "size": 8,
-      "members": [
-        "CALX",
-        "CDNS",
-        "CRUS",
-        "QCOM",
-        "SNPS",
-        "SWKS",
-        "TRMB",
-        "ZBRA"
-      ]
-    },
-    {
-      "cluster_rank": 85,
-      "cluster_id": 85,
-      "size": 8,
-      "members": [
-        "FBIN",
-        "LPX",
-        "MAS",
-        "MNRO",
-        "OC",
-        "SWK",
-        "WFG",
-        "WHR"
-      ]
-    },
-    {
-      "cluster_rank": 86,
-      "cluster_id": 86,
-      "size": 8,
-      "members": [
-        "FIS",
-        "FISV",
-        "GPN",
-        "KDP",
-        "MA",
-        "MNST",
-        "V",
-        "VRAR"
-      ]
-    },
-    {
-      "cluster_rank": 87,
-      "cluster_id": 87,
+      "cluster_rank": 82,
+      "cluster_id": 82,
       "size": 8,
       "members": [
         "HYFM",
-        "PARRO.PA",
         "PGY",
+        "PSNL",
         "RDDT",
         "TSLA",
         "TSLL",
@@ -1507,50 +1436,22 @@
       ]
     },
     {
-      "cluster_rank": 88,
-      "cluster_id": 88,
+      "cluster_rank": 83,
+      "cluster_id": 83,
       "size": 7,
       "members": [
-        "AAPL",
-        "AMZN",
-        "GOOGL",
-        "META",
-        "MSFT",
-        "PINS",
-        "SNAP"
+        "ABNB",
+        "DASH",
+        "DUOL",
+        "FOUR",
+        "NU",
+        "STNE",
+        "UBER"
       ]
     },
     {
-      "cluster_rank": 89,
-      "cluster_id": 89,
-      "size": 7,
-      "members": [
-        "ACN",
-        "INFY",
-        "IT",
-        "MANH",
-        "PEGA",
-        "RELX",
-        "SAP"
-      ]
-    },
-    {
-      "cluster_rank": 90,
-      "cluster_id": 90,
-      "size": 7,
-      "members": [
-        "AEIS",
-        "CDXS",
-        "GILT",
-        "IRDM",
-        "LASR",
-        "MTSI",
-        "VSAT"
-      ]
-    },
-    {
-      "cluster_rank": 91,
-      "cluster_id": 91,
+      "cluster_rank": 84,
+      "cluster_id": 84,
       "size": 7,
       "members": [
         "AER",
@@ -1563,8 +1464,8 @@
       ]
     },
     {
-      "cluster_rank": 92,
-      "cluster_id": 92,
+      "cluster_rank": 85,
+      "cluster_id": 85,
       "size": 7,
       "members": [
         "ALNY",
@@ -1572,30 +1473,58 @@
         "EXEL",
         "HALO",
         "NBIX",
-        "PSTG",
+        "RAYS",
         "UTHR"
       ]
     },
     {
-      "cluster_rank": 93,
-      "cluster_id": 93,
+      "cluster_rank": 86,
+      "cluster_id": 86,
       "size": 7,
       "members": [
         "ARWR",
+        "AXSM",
         "CAPR",
-        "CYTK",
-        "EWTX",
-        "PERF",
+        "INSM",
+        "QRVO",
         "RGNX",
         "SRPT"
       ]
     },
     {
-      "cluster_rank": 94,
-      "cluster_id": 94,
+      "cluster_rank": 87,
+      "cluster_id": 87,
       "size": 7,
       "members": [
-        "BITD",
+        "AZ",
+        "EVEX",
+        "LEU",
+        "NNE",
+        "OKLO",
+        "SMR",
+        "XE"
+      ]
+    },
+    {
+      "cluster_rank": 88,
+      "cluster_id": 88,
+      "size": 7,
+      "members": [
+        "BASFY",
+        "HSBC",
+        "MT",
+        "SAN",
+        "SBLK",
+        "STLA",
+        "VEOEY"
+      ]
+    },
+    {
+      "cluster_rank": 89,
+      "cluster_id": 89,
+      "size": 7,
+      "members": [
+        "BLFS",
         "CHRD",
         "DMLP",
         "EE",
@@ -1605,64 +1534,50 @@
       ]
     },
     {
-      "cluster_rank": 95,
-      "cluster_id": 95,
+      "cluster_rank": 90,
+      "cluster_id": 90,
       "size": 7,
       "members": [
         "BLK",
+        "CALX",
         "COMP",
         "DIS",
-        "FOUR",
-        "NU",
-        "STNE",
-        "Z"
+        "TRMB",
+        "Z",
+        "ZBRA"
       ]
     },
     {
-      "cluster_rank": 96,
-      "cluster_id": 96,
+      "cluster_rank": 91,
+      "cluster_id": 91,
       "size": 7,
       "members": [
-        "CAG",
-        "FLO",
-        "GIS",
-        "HRL",
-        "KHC",
-        "RBOT",
-        "SJM"
+        "BSY",
+        "FIG",
+        "HCAT",
+        "MANH",
+        "PCOR",
+        "PEGA",
+        "ZETA"
       ]
     },
     {
-      "cluster_rank": 97,
-      "cluster_id": 97,
+      "cluster_rank": 92,
+      "cluster_id": 92,
       "size": 7,
       "members": [
-        "CALM",
-        "LKQ",
-        "MHK",
-        "SLG",
-        "SPWR",
-        "VITL",
-        "WD"
+        "CDNS",
+        "CRUS",
+        "EIS",
+        "PLUR",
+        "QCOM",
+        "SNPS",
+        "SWKS"
       ]
     },
     {
-      "cluster_rank": 98,
-      "cluster_id": 98,
-      "size": 7,
-      "members": [
-        "CAT",
-        "DE",
-        "GS",
-        "MS",
-        "SVXY",
-        "USLM",
-        "VNM"
-      ]
-    },
-    {
-      "cluster_rank": 99,
-      "cluster_id": 99,
+      "cluster_rank": 93,
+      "cluster_id": 93,
       "size": 7,
       "members": [
         "DLTR",
@@ -1675,8 +1590,49 @@
       ]
     },
     {
-      "cluster_rank": 100,
-      "cluster_id": 100,
+      "cluster_rank": 94,
+      "cluster_id": 94,
+      "size": 7,
+      "members": [
+        "EXPI",
+        "GENB",
+        "IMNM",
+        "IRD",
+        "MGX",
+        "PRME",
+        "VERA"
+      ]
+    },
+    {
+      "cluster_rank": 95,
+      "cluster_id": 95,
+      "size": 7,
+      "members": [
+        "FTNT",
+        "NTNX",
+        "PANW",
+        "RBRK",
+        "SPWR",
+        "TENB",
+        "VRNS"
+      ]
+    },
+    {
+      "cluster_rank": 96,
+      "cluster_id": 96,
+      "size": 6,
+      "members": [
+        "AES",
+        "CTM",
+        "DAT",
+        "SECZ",
+        "SRFM",
+        "WATT"
+      ]
+    },
+    {
+      "cluster_rank": 97,
+      "cluster_id": 97,
       "size": 6,
       "members": [
         "ALLE",
@@ -1688,8 +1644,8 @@
       ]
     },
     {
-      "cluster_rank": 101,
-      "cluster_id": 101,
+      "cluster_rank": 98,
+      "cluster_id": 98,
       "size": 6,
       "members": [
         "ALLY",
@@ -1701,8 +1657,8 @@
       ]
     },
     {
-      "cluster_rank": 102,
-      "cluster_id": 102,
+      "cluster_rank": 99,
+      "cluster_id": 99,
       "size": 6,
       "members": [
         "AMR",
@@ -1714,8 +1670,21 @@
       ]
     },
     {
-      "cluster_rank": 103,
-      "cluster_id": 103,
+      "cluster_rank": 100,
+      "cluster_id": 100,
+      "size": 6,
+      "members": [
+        "APD",
+        "HON",
+        "IFF",
+        "ITW",
+        "LIN",
+        "MMM"
+      ]
+    },
+    {
+      "cluster_rank": 101,
+      "cluster_id": 101,
       "size": 6,
       "members": [
         "ARCC",
@@ -1727,14 +1696,40 @@
       ]
     },
     {
+      "cluster_rank": 102,
+      "cluster_id": 102,
+      "size": 6,
+      "members": [
+        "BAX",
+        "BDX",
+        "JEPI",
+        "KSPI",
+        "OMAH",
+        "RMD"
+      ]
+    },
+    {
+      "cluster_rank": 103,
+      "cluster_id": 103,
+      "size": 6,
+      "members": [
+        "BHVN",
+        "DYN",
+        "IDYA",
+        "KRRO",
+        "RNA",
+        "WVE"
+      ]
+    },
+    {
       "cluster_rank": 104,
       "cluster_id": 104,
       "size": 6,
       "members": [
         "BWX",
         "FXY",
-        "HYMTF",
         "IGOV",
+        "LNSTY",
         "WIP",
         "YCL"
       ]
@@ -1757,17 +1752,30 @@
       "cluster_id": 106,
       "size": 6,
       "members": [
+        "CAI",
+        "DNA",
+        "GH",
+        "MRNA",
+        "NTRA",
+        "TEM"
+      ]
+    },
+    {
+      "cluster_rank": 107,
+      "cluster_id": 107,
+      "size": 6,
+      "members": [
         "CHTR",
         "CMCSA",
-        "RMAX",
+        "SKYT",
         "T",
         "TMUS",
         "VZ"
       ]
     },
     {
-      "cluster_rank": 107,
-      "cluster_id": 107,
+      "cluster_rank": 108,
+      "cluster_id": 108,
       "size": 6,
       "members": [
         "CNI",
@@ -1776,19 +1784,6 @@
         "ODFL",
         "UNP",
         "UPS"
-      ]
-    },
-    {
-      "cluster_rank": 108,
-      "cluster_id": 108,
-      "size": 6,
-      "members": [
-        "CTM",
-        "CTRA",
-        "INTR",
-        "SECZ",
-        "SRFM",
-        "WATT"
       ]
     },
     {
@@ -1812,7 +1807,7 @@
         "DOLE",
         "JBS",
         "NOMD",
-        "QRVO",
+        "RMAX",
         "SFD",
         "TSN"
       ]
@@ -1835,28 +1830,16 @@
       "cluster_id": 112,
       "size": 5,
       "members": [
-        "AES",
-        "KR",
-        "SFM",
-        "UUP",
-        "YANG"
+        "ALAB",
+        "BGM",
+        "CLS",
+        "CRDO",
+        "KTWIY"
       ]
     },
     {
       "cluster_rank": 113,
       "cluster_id": 113,
-      "size": 5,
-      "members": [
-        "ALAB",
-        "CLS",
-        "CRDO",
-        "KTWIY",
-        "VERA"
-      ]
-    },
-    {
-      "cluster_rank": 114,
-      "cluster_id": 114,
       "size": 5,
       "members": [
         "AMP",
@@ -1867,15 +1850,27 @@
       ]
     },
     {
+      "cluster_rank": 114,
+      "cluster_id": 114,
+      "size": 5,
+      "members": [
+        "APO",
+        "BX",
+        "KKR",
+        "PRCT",
+        "TMDX"
+      ]
+    },
+    {
       "cluster_rank": 115,
       "cluster_id": 115,
       "size": 5,
       "members": [
-        "ARVN",
-        "KRRO",
-        "KYMR",
-        "NRIX",
-        "WVE"
+        "AZO",
+        "COST",
+        "ROL",
+        "VERS",
+        "WMT"
       ]
     },
     {
@@ -1883,11 +1878,11 @@
       "cluster_id": 116,
       "size": 5,
       "members": [
-        "AZO",
-        "COST",
-        "ELWS.TA",
-        "ROL",
-        "WMT"
+        "BITD",
+        "KR",
+        "SFM",
+        "UUP",
+        "YANG"
       ]
     },
     {
@@ -1895,11 +1890,11 @@
       "cluster_id": 117,
       "size": 5,
       "members": [
-        "BOTT",
-        "EVEX",
-        "HUMN",
-        "LZM",
-        "TATT"
+        "CAH",
+        "COR",
+        "ELWS.TA",
+        "MCK",
+        "PGR"
       ]
     },
     {
@@ -1907,28 +1902,16 @@
       "cluster_id": 118,
       "size": 5,
       "members": [
-        "BSY",
-        "GDRX",
-        "GENI",
-        "GTLB",
-        "PCOR"
+        "CAT",
+        "DE",
+        "GS",
+        "MS",
+        "USLM"
       ]
     },
     {
       "cluster_rank": 119,
       "cluster_id": 119,
-      "size": 5,
-      "members": [
-        "CAH",
-        "COR",
-        "MCK",
-        "PGR",
-        "SKYT"
-      ]
-    },
-    {
-      "cluster_rank": 120,
-      "cluster_id": 120,
       "size": 5,
       "members": [
         "CELH",
@@ -1939,8 +1922,8 @@
       ]
     },
     {
-      "cluster_rank": 121,
-      "cluster_id": 121,
+      "cluster_rank": 120,
+      "cluster_id": 120,
       "size": 5,
       "members": [
         "CGAU",
@@ -1951,8 +1934,8 @@
       ]
     },
     {
-      "cluster_rank": 122,
-      "cluster_id": 122,
+      "cluster_rank": 121,
+      "cluster_id": 121,
       "size": 5,
       "members": [
         "CNDT",
@@ -1963,8 +1946,8 @@
       ]
     },
     {
-      "cluster_rank": 123,
-      "cluster_id": 123,
+      "cluster_rank": 122,
+      "cluster_id": 122,
       "size": 5,
       "members": [
         "CRC",
@@ -1975,11 +1958,23 @@
       ]
     },
     {
+      "cluster_rank": 123,
+      "cluster_id": 123,
+      "size": 5,
+      "members": [
+        "DELL",
+        "HPE",
+        "HPQ",
+        "NTAP",
+        "P"
+      ]
+    },
+    {
       "cluster_rank": 124,
       "cluster_id": 124,
       "size": 5,
       "members": [
-        "DAT",
+        "ERJ",
         "MOB",
         "ONDS",
         "RCAT",
@@ -1991,11 +1986,11 @@
       "cluster_id": 125,
       "size": 5,
       "members": [
-        "DELL",
-        "HPE",
-        "HPQ",
-        "NTAP",
-        "P"
+        "FIS",
+        "FISV",
+        "GPN",
+        "MA",
+        "V"
       ]
     },
     {
@@ -2003,7 +1998,7 @@
       "cluster_id": 126,
       "size": 5,
       "members": [
-        "FMET",
+        "GAMB",
         "GLD",
         "IAU",
         "PHYS",
@@ -2013,12 +2008,13 @@
     {
       "cluster_rank": 127,
       "cluster_id": 127,
-      "size": 4,
+      "size": 5,
       "members": [
-        "ADYEY",
-        "LOGI",
-        "NTDOY",
-        "RACE"
+        "JBTM",
+        "LKQ",
+        "MHK",
+        "SLG",
+        "WD"
       ]
     },
     {
@@ -2037,15 +2033,26 @@
       "cluster_id": 129,
       "size": 4,
       "members": [
-        "ALHC",
-        "CLOV",
-        "LNSTY",
-        "OSCR"
+        "AEIS",
+        "CDXS",
+        "LASR",
+        "MTSI"
       ]
     },
     {
       "cluster_rank": 130,
       "cluster_id": 130,
+      "size": 4,
+      "members": [
+        "ALHC",
+        "CLOV",
+        "ORAN",
+        "OSCR"
+      ]
+    },
+    {
+      "cluster_rank": 131,
+      "cluster_id": 131,
       "size": 4,
       "members": [
         "AMKR",
@@ -2055,8 +2062,8 @@
       ]
     },
     {
-      "cluster_rank": 131,
-      "cluster_id": 131,
+      "cluster_rank": 132,
+      "cluster_id": 132,
       "size": 4,
       "members": [
         "AMRX",
@@ -2066,30 +2073,30 @@
       ]
     },
     {
-      "cluster_rank": 132,
-      "cluster_id": 132,
-      "size": 4,
-      "members": [
-        "AU",
-        "FTML",
-        "GFI",
-        "HMY"
-      ]
-    },
-    {
       "cluster_rank": 133,
       "cluster_id": 133,
       "size": 4,
       "members": [
-        "BDSX",
-        "CLPT",
-        "HCAT",
-        "SDGR"
+        "AU",
+        "GFI",
+        "HMY",
+        "HYMTF"
       ]
     },
     {
       "cluster_rank": 134,
       "cluster_id": 134,
+      "size": 4,
+      "members": [
+        "BDSX",
+        "BFLY",
+        "CLPT",
+        "SDGR"
+      ]
+    },
+    {
+      "cluster_rank": 135,
+      "cluster_id": 135,
       "size": 4,
       "members": [
         "BKRKY",
@@ -2099,19 +2106,19 @@
       ]
     },
     {
-      "cluster_rank": 135,
-      "cluster_id": 135,
+      "cluster_rank": 136,
+      "cluster_id": 136,
       "size": 4,
       "members": [
         "BMNR",
-        "BTAI",
         "BTGO",
-        "BULL"
+        "BULL",
+        "WRTBY"
       ]
     },
     {
-      "cluster_rank": 136,
-      "cluster_id": 136,
+      "cluster_rank": 137,
+      "cluster_id": 137,
       "size": 4,
       "members": [
         "BNDX",
@@ -2121,8 +2128,8 @@
       ]
     },
     {
-      "cluster_rank": 137,
-      "cluster_id": 137,
+      "cluster_rank": 138,
+      "cluster_id": 138,
       "size": 4,
       "members": [
         "BNY",
@@ -2132,19 +2139,30 @@
       ]
     },
     {
-      "cluster_rank": 138,
-      "cluster_id": 138,
+      "cluster_rank": 139,
+      "cluster_id": 139,
+      "size": 4,
+      "members": [
+        "BOTT",
+        "BZAI",
+        "HUMN",
+        "LZM"
+      ]
+    },
+    {
+      "cluster_rank": 140,
+      "cluster_id": 140,
       "size": 4,
       "members": [
         "BTI",
-        "MMC",
+        "CIVI",
         "MO",
         "PM"
       ]
     },
     {
-      "cluster_rank": 139,
-      "cluster_id": 139,
+      "cluster_rank": 141,
+      "cluster_id": 141,
       "size": 4,
       "members": [
         "BUSE",
@@ -2154,19 +2172,19 @@
       ]
     },
     {
-      "cluster_rank": 140,
-      "cluster_id": 140,
+      "cluster_rank": 142,
+      "cluster_id": 142,
       "size": 4,
       "members": [
         "CEVA",
         "INTC",
         "LSCC",
-        "TE"
+        "TELO"
       ]
     },
     {
-      "cluster_rank": 141,
-      "cluster_id": 141,
+      "cluster_rank": 143,
+      "cluster_id": 143,
       "size": 4,
       "members": [
         "CHWY",
@@ -2176,8 +2194,8 @@
       ]
     },
     {
-      "cluster_rank": 142,
-      "cluster_id": 142,
+      "cluster_rank": 144,
+      "cluster_id": 144,
       "size": 4,
       "members": [
         "CLF",
@@ -2187,8 +2205,8 @@
       ]
     },
     {
-      "cluster_rank": 143,
-      "cluster_id": 143,
+      "cluster_rank": 145,
+      "cluster_id": 145,
       "size": 4,
       "members": [
         "CNBS",
@@ -2198,8 +2216,8 @@
       ]
     },
     {
-      "cluster_rank": 144,
-      "cluster_id": 144,
+      "cluster_rank": 146,
+      "cluster_id": 146,
       "size": 4,
       "members": [
         "DBC",
@@ -2209,19 +2227,19 @@
       ]
     },
     {
-      "cluster_rank": 145,
-      "cluster_id": 145,
+      "cluster_rank": 147,
+      "cluster_id": 147,
       "size": 4,
       "members": [
         "DEO",
         "NSRGY",
-        "TECH",
+        "SAND",
         "UL"
       ]
     },
     {
-      "cluster_rank": 146,
-      "cluster_id": 146,
+      "cluster_rank": 148,
+      "cluster_id": 148,
       "size": 4,
       "members": [
         "DINO",
@@ -2231,41 +2249,41 @@
       ]
     },
     {
-      "cluster_rank": 147,
-      "cluster_id": 147,
+      "cluster_rank": 149,
+      "cluster_id": 149,
       "size": 4,
       "members": [
-        "DOX",
-        "IBM",
-        "MMS",
-        "VTLE"
+        "ESI",
+        "GNRC",
+        "GOP",
+        "SMMT"
       ]
     },
     {
-      "cluster_rank": 148,
-      "cluster_id": 148,
+      "cluster_rank": 150,
+      "cluster_id": 150,
       "size": 4,
       "members": [
-        "EXPI",
+        "ESTC",
+        "FROG",
+        "FSLY",
+        "GTLB"
+      ]
+    },
+    {
+      "cluster_rank": 151,
+      "cluster_id": 151,
+      "size": 4,
+      "members": [
+        "FTML",
         "PALL",
         "PPLT",
         "SPPP"
       ]
     },
     {
-      "cluster_rank": 149,
-      "cluster_id": 149,
-      "size": 4,
-      "members": [
-        "FTNT",
-        "NTNX",
-        "PANW",
-        "RBRK"
-      ]
-    },
-    {
-      "cluster_rank": 150,
-      "cluster_id": 150,
+      "cluster_rank": 152,
+      "cluster_id": 152,
       "size": 4,
       "members": [
         "GROY",
@@ -2275,19 +2293,8 @@
       ]
     },
     {
-      "cluster_rank": 151,
-      "cluster_id": 151,
-      "size": 4,
-      "members": [
-        "JEPI",
-        "KSPI",
-        "OMAH",
-        "QXO"
-      ]
-    },
-    {
-      "cluster_rank": 152,
-      "cluster_id": 152,
+      "cluster_rank": 153,
+      "cluster_id": 153,
       "size": 4,
       "members": [
         "LAC",
@@ -2297,8 +2304,8 @@
       ]
     },
     {
-      "cluster_rank": 153,
-      "cluster_id": 153,
+      "cluster_rank": 154,
+      "cluster_id": 154,
       "size": 4,
       "members": [
         "LTPZ",
