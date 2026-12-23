@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "source": "yfinance",
   "revenue_weights": {
     "r01": 0.25,
@@ -16,45 +16,45 @@
       "ticker": "A",
       "revenue": {
         "valid": true,
-        "R0": 1878000000.0,
-        "R1": 1835000000.0,
-        "R2": 1798000000.0,
-        "R3": 1738000000.0,
-        "r01": 0.023433242506812002,
-        "r12": 0.02057842046718572,
-        "r03": 0.08055235903337166,
-        "rawScore": 0.05727648911680385,
-        "latestDate": "2026-07-31",
-        "latestPeriod": "Q3",
+        "R0": 2040000000.0,
+        "R1": 1878000000.0,
+        "R2": 1835000000.0,
+        "R3": 1861000000.0,
+        "r01": 0.08626198083067083,
+        "r12": 0.023433242506812002,
+        "r03": 0.09618484685652873,
+        "rawScore": 0.08279138969760674,
+        "latestDate": "2026-10-31",
+        "latestPeriod": "Q4",
         "latestYear": "2026"
       },
       "operatingMargin": {
         "valid": true,
-        "O0": 0.2364217252396166,
-        "O1": 0.21743869209809263,
-        "O2": 0.19632925472747498,
-        "O3": 0.20713463751438435,
-        "o01": 0.01898303314152397,
-        "o12": 0.021109437370617656,
-        "o03": 0.029287087725232253,
-        "rawScore": 0.02548442652611299
+        "O0": null,
+        "O1": 0.2364217252396166,
+        "O2": 0.21743869209809263,
+        "O3": 0.23804406233207953,
+        "o01": null,
+        "o12": 0.01898303314152397,
+        "o03": null,
+        "rawScore": 0.01898303314152397
       },
       "grossMargin": {
         "valid": true,
-        "G0": 0.5548455804046858,
-        "G1": 0.5395095367847411,
-        "G2": 0.5261401557285873,
-        "G3": 0.5109321058688148,
-        "g01": 0.015336043619944673,
-        "g12": 0.013369381056153817,
-        "g03": 0.04391347453587102,
-        "rawScore": 0.032187502784931855
+        "G0": null,
+        "G1": 0.5548455804046858,
+        "G2": 0.5395095367847411,
+        "G3": 0.5319720580333154,
+        "g01": null,
+        "g12": 0.015336043619944673,
+        "g03": null,
+        "rawScore": 0.015336043619944673
       },
-      "tamScore": 38.46,
-      "moatScore": 64.72,
-      "operatingMarginTrendScore": 59.8,
-      "grossMarginTrendScore": 77.36,
-      "moatSource": "operatingMargin",
+      "tamScore": 48.68,
+      "moatScore": 56.59,
+      "operatingMarginTrendScore": 55.43,
+      "grossMarginTrendScore": 66.16,
+      "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
         {
@@ -418,7 +418,7 @@
         "g03": 0.007097481756053736,
         "rawScore": 1.4785690841112413e-05
       },
-      "tamScore": 47.1,
+      "tamScore": 47.0,
       "moatScore": 28.98,
       "operatingMarginTrendScore": 27.77,
       "grossMarginTrendScore": 43.28,
@@ -1234,7 +1234,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 45.94,
+      "tamScore": 45.84,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -1438,7 +1438,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 45.21,
+      "tamScore": 45.1,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -2142,7 +2142,7 @@
       "tamScore": 84.51,
       "moatScore": 67.58,
       "operatingMarginTrendScore": 84.32,
-      "grossMarginTrendScore": 75.35,
+      "grossMarginTrendScore": 75.47,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -3870,8 +3870,8 @@
         "rawScore": -0.012798772733483132
       },
       "tamScore": 73.55,
-      "moatScore": 63.34,
-      "operatingMarginTrendScore": 58.23,
+      "moatScore": 63.46,
+      "operatingMarginTrendScore": 58.34,
       "grossMarginTrendScore": 22.52,
       "moatSource": "operatingMargin",
       "error": null,
@@ -4056,7 +4056,7 @@
       "tamScore": 71.55,
       "moatScore": 84.77,
       "operatingMarginTrendScore": 79.51,
-      "grossMarginTrendScore": 70.75,
+      "grossMarginTrendScore": 70.87,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -6130,7 +6130,7 @@
       "tamScore": 56.16,
       "moatScore": 64.95,
       "operatingMarginTrendScore": 60.81,
-      "grossMarginTrendScore": 72.88,
+      "grossMarginTrendScore": 73.0,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -7538,7 +7538,7 @@
       "tamScore": 31.72,
       "moatScore": 53.72,
       "operatingMarginTrendScore": 48.94,
-      "grossMarginTrendScore": 70.28,
+      "grossMarginTrendScore": 70.4,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -8564,7 +8564,7 @@
         "rawScore": null
       },
       "tamScore": 60.7,
-      "moatScore": 60.37,
+      "moatScore": 60.48,
       "operatingMarginTrendScore": 55.21,
       "grossMarginTrendScore": null,
       "moatSource": "operatingMargin",
@@ -9118,7 +9118,7 @@
       "tamScore": 58.48,
       "moatScore": 74.11,
       "operatingMarginTrendScore": 68.76,
-      "grossMarginTrendScore": 72.41,
+      "grossMarginTrendScore": 72.52,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -9472,7 +9472,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 40.89,
+      "tamScore": 40.78,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -9942,7 +9942,7 @@
         "g03": null,
         "rawScore": -0.006548009778501117
       },
-      "tamScore": 41.41,
+      "tamScore": 41.31,
       "moatScore": 28.41,
       "operatingMarginTrendScore": 87.46,
       "grossMarginTrendScore": 29.83,
@@ -10679,8 +10679,8 @@
         "rawScore": null
       },
       "tamScore": 34.77,
-      "moatScore": 64.49,
-      "operatingMarginTrendScore": 59.46,
+      "moatScore": 64.6,
+      "operatingMarginTrendScore": 59.57,
       "grossMarginTrendScore": null,
       "moatSource": "operatingMargin",
       "error": null,
@@ -11047,8 +11047,8 @@
         "rawScore": 0.011197688686839171
       },
       "tamScore": 52.69,
-      "moatScore": 61.28,
-      "operatingMarginTrendScore": 56.1,
+      "moatScore": 61.4,
+      "operatingMarginTrendScore": 56.22,
       "grossMarginTrendScore": 61.67,
       "moatSource": "operatingMargin",
       "error": null,
@@ -11335,7 +11335,7 @@
       "tamScore": 50.79,
       "moatScore": 75.37,
       "operatingMarginTrendScore": 69.76,
-      "grossMarginTrendScore": 72.17,
+      "grossMarginTrendScore": 72.29,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -11517,7 +11517,7 @@
         "rawScore": -0.0026478968485328493
       },
       "tamScore": 88.3,
-      "moatScore": 59.56,
+      "moatScore": 59.68,
       "operatingMarginTrendScore": 54.31,
       "grossMarginTrendScore": 37.38,
       "moatSource": "operatingMargin",
@@ -12253,9 +12253,9 @@
         "rawScore": 0.01643850159361704
       },
       "tamScore": 18.34,
-      "moatScore": 57.62,
-      "operatingMarginTrendScore": 55.43,
-      "grossMarginTrendScore": 67.22,
+      "moatScore": 57.73,
+      "operatingMarginTrendScore": 55.54,
+      "grossMarginTrendScore": 67.33,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -14587,9 +14587,9 @@
         "rawScore": 0.0227854048268768
       },
       "tamScore": 66.07,
-      "moatScore": 63.46,
+      "moatScore": 63.57,
       "operatingMarginTrendScore": 53.08,
-      "grossMarginTrendScore": 71.58,
+      "grossMarginTrendScore": 71.7,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -14957,7 +14957,7 @@
       "tamScore": 71.97,
       "moatScore": 73.2,
       "operatingMarginTrendScore": 67.86,
-      "grossMarginTrendScore": 77.24,
+      "grossMarginTrendScore": 77.36,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -15506,7 +15506,7 @@
         "g03": 0.0013242661454675453,
         "rawScore": -0.0047575756376908975
       },
-      "tamScore": 42.57,
+      "tamScore": 42.47,
       "moatScore": 37.69,
       "operatingMarginTrendScore": 35.61,
       "grossMarginTrendScore": 32.43,
@@ -15708,8 +15708,8 @@
         "g03": 0.008785445981533635,
         "rawScore": 0.01412312091950459
       },
-      "tamScore": 44.05,
-      "moatScore": 60.25,
+      "tamScore": 43.94,
+      "moatScore": 60.37,
       "operatingMarginTrendScore": 54.98,
       "grossMarginTrendScore": 64.86,
       "moatSource": "operatingMargin",
@@ -16914,7 +16914,7 @@
         "g03": -0.012003440400200627,
         "rawScore": -0.002332629084454036
       },
-      "tamScore": 44.99,
+      "tamScore": 44.89,
       "moatScore": 83.96,
       "operatingMarginTrendScore": 78.61,
       "grossMarginTrendScore": 38.56,
@@ -17587,7 +17587,7 @@
         "rawScore": -0.0015001694848689987
       },
       "tamScore": 33.19,
-      "moatScore": 58.3,
+      "moatScore": 58.42,
       "operatingMarginTrendScore": 53.42,
       "grossMarginTrendScore": 40.21,
       "moatSource": "operatingMargin",
@@ -21300,7 +21300,7 @@
       "tamScore": 64.81,
       "moatScore": 75.83,
       "operatingMarginTrendScore": 70.44,
-      "grossMarginTrendScore": 76.18,
+      "grossMarginTrendScore": 76.3,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -21987,7 +21987,7 @@
         "g03": -0.03618870394225315,
         "rawScore": -0.02763738766667967
       },
-      "tamScore": 40.46,
+      "tamScore": 40.36,
       "moatScore": 69.64,
       "operatingMarginTrendScore": 64.61,
       "grossMarginTrendScore": 14.03,
@@ -22612,8 +22612,8 @@
         "rawScore": null
       },
       "tamScore": 50.68,
-      "moatScore": 61.63,
-      "operatingMarginTrendScore": 56.44,
+      "moatScore": 61.74,
+      "operatingMarginTrendScore": 56.55,
       "grossMarginTrendScore": null,
       "moatSource": "operatingMargin",
       "error": null,
@@ -25781,8 +25781,8 @@
         "rawScore": 0.009479448762717137
       },
       "tamScore": 61.85,
-      "moatScore": 62.66,
-      "operatingMarginTrendScore": 57.33,
+      "moatScore": 62.77,
+      "operatingMarginTrendScore": 57.45,
       "grossMarginTrendScore": 58.84,
       "moatSource": "operatingMargin",
       "error": null,
@@ -27745,7 +27745,7 @@
       "tamScore": 56.69,
       "moatScore": 86.48,
       "operatingMarginTrendScore": 81.63,
-      "grossMarginTrendScore": 69.22,
+      "grossMarginTrendScore": 69.34,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -27927,9 +27927,9 @@
         "rawScore": 0.017206068649428363
       },
       "tamScore": 26.13,
-      "moatScore": 62.31,
-      "operatingMarginTrendScore": 57.11,
-      "grossMarginTrendScore": 68.04,
+      "moatScore": 62.43,
+      "operatingMarginTrendScore": 57.22,
+      "grossMarginTrendScore": 68.16,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -28496,7 +28496,7 @@
         "g03": -0.0030512478031854418,
         "rawScore": -0.003116044884659158
       },
-      "tamScore": 47.42,
+      "tamScore": 47.31,
       "moatScore": 17.18,
       "operatingMarginTrendScore": 18.14,
       "grossMarginTrendScore": 36.08,
@@ -29416,7 +29416,7 @@
         "g03": null,
         "rawScore": 0.04191821811767593
       },
-      "tamScore": 40.04,
+      "tamScore": 39.94,
       "moatScore": 74.91,
       "operatingMarginTrendScore": 65.62,
       "grossMarginTrendScore": 83.02,
@@ -30339,7 +30339,7 @@
       "tamScore": 10.85,
       "moatScore": 52.81,
       "operatingMarginTrendScore": 48.38,
-      "grossMarginTrendScore": 74.41,
+      "grossMarginTrendScore": 74.53,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -30520,7 +30520,7 @@
         "g03": 0.019662090031339674,
         "rawScore": 0.009558132363020378
       },
-      "tamScore": 42.68,
+      "tamScore": 42.57,
       "moatScore": 51.55,
       "operatingMarginTrendScore": 47.26,
       "grossMarginTrendScore": 59.08,
@@ -31033,7 +31033,7 @@
         "rawScore": 0.01315742220226401
       },
       "tamScore": 6.32,
-      "moatScore": 56.93,
+      "moatScore": 57.04,
       "operatingMarginTrendScore": 51.85,
       "grossMarginTrendScore": 63.8,
       "moatSource": "operatingMargin",
@@ -31689,7 +31689,7 @@
       "tamScore": 84.93,
       "moatScore": 73.88,
       "operatingMarginTrendScore": 68.53,
-      "grossMarginTrendScore": 68.87,
+      "grossMarginTrendScore": 68.99,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -32624,7 +32624,7 @@
         "g03": -0.03643772958587188,
         "rawScore": -0.026271340645164745
       },
-      "tamScore": 48.47,
+      "tamScore": 48.37,
       "moatScore": 15.81,
       "operatingMarginTrendScore": 13.77,
       "grossMarginTrendScore": 14.86,
@@ -33729,9 +33729,9 @@
         "rawScore": 0.01782522855009036
       },
       "tamScore": 33.09,
-      "moatScore": 64.6,
-      "operatingMarginTrendScore": 59.57,
-      "grossMarginTrendScore": 68.51,
+      "moatScore": 64.72,
+      "operatingMarginTrendScore": 59.69,
+      "grossMarginTrendScore": 68.63,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -35019,7 +35019,7 @@
       "tamScore": 53.21,
       "moatScore": 68.5,
       "operatingMarginTrendScore": 63.72,
-      "grossMarginTrendScore": 75.94,
+      "grossMarginTrendScore": 76.06,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -35722,7 +35722,7 @@
       "tamScore": 78.08,
       "moatScore": 82.02,
       "operatingMarginTrendScore": 76.71,
-      "grossMarginTrendScore": 73.58,
+      "grossMarginTrendScore": 73.7,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -36309,7 +36309,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 48.37,
+      "tamScore": 48.26,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -36493,10 +36493,10 @@
         "g03": 0.02774289294368154,
         "rawScore": 0.02774289294368154
       },
-      "tamScore": 40.99,
+      "tamScore": 40.89,
       "moatScore": 65.98,
       "operatingMarginTrendScore": 36.39,
-      "grossMarginTrendScore": 73.94,
+      "grossMarginTrendScore": 74.06,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -37467,7 +37467,7 @@
         "g03": -0.0005482073927847719,
         "rawScore": 0.001226854566801927
       },
-      "tamScore": 44.26,
+      "tamScore": 44.15,
       "moatScore": 55.1,
       "operatingMarginTrendScore": 50.5,
       "grossMarginTrendScore": 45.64,
@@ -37835,7 +37835,7 @@
         "g03": 0.0034185617322641804,
         "rawScore": 0.00026026906761685313
       },
-      "tamScore": 42.99,
+      "tamScore": 42.89,
       "moatScore": 30.36,
       "operatingMarginTrendScore": 29.23,
       "grossMarginTrendScore": 43.99,
@@ -38691,7 +38691,7 @@
         "g03": 0.09224733850373712,
         "rawScore": 0.07144629820921305
       },
-      "tamScore": 41.2,
+      "tamScore": 41.1,
       "moatScore": 84.08,
       "operatingMarginTrendScore": 98.32,
       "grossMarginTrendScore": 89.03,
@@ -39530,8 +39530,8 @@
         "rawScore": -0.00895719470075727
       },
       "tamScore": 60.06,
-      "moatScore": 63.8,
-      "operatingMarginTrendScore": 58.57,
+      "moatScore": 63.92,
+      "operatingMarginTrendScore": 58.68,
       "grossMarginTrendScore": 26.89,
       "moatSource": "operatingMargin",
       "error": null,
@@ -39731,10 +39731,10 @@
         "g03": 0.022711205954738634,
         "rawScore": 0.022711205954738634
       },
-      "tamScore": 40.67,
+      "tamScore": 40.57,
       "moatScore": 67.47,
       "operatingMarginTrendScore": 62.93,
-      "grossMarginTrendScore": 71.46,
+      "grossMarginTrendScore": 71.58,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -41195,10 +41195,10 @@
         "g03": 0.026421377935438917,
         "rawScore": 0.026421377935438913
       },
-      "tamScore": 39.2,
+      "tamScore": 39.09,
       "moatScore": 72.16,
       "operatingMarginTrendScore": 66.74,
-      "grossMarginTrendScore": 73.47,
+      "grossMarginTrendScore": 73.58,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -41481,8 +41481,8 @@
         "g03": 0.00797521509667698,
         "rawScore": 0.00797521509667698
       },
-      "tamScore": 43.2,
-      "moatScore": 58.99,
+      "tamScore": 43.1,
+      "moatScore": 59.11,
       "operatingMarginTrendScore": 53.75,
       "grossMarginTrendScore": 57.08,
       "moatSource": "operatingMargin",
@@ -42603,9 +42603,9 @@
         "g03": 0.004176717996465129,
         "rawScore": -7.502376413332521e-05
       },
-      "tamScore": 44.36,
-      "moatScore": 62.43,
-      "operatingMarginTrendScore": 57.22,
+      "tamScore": 44.26,
+      "moatScore": 62.54,
+      "operatingMarginTrendScore": 57.33,
       "grossMarginTrendScore": 43.04,
       "moatSource": "operatingMargin",
       "error": null,
@@ -43592,7 +43592,7 @@
         "g03": null,
         "rawScore": -0.00858586257724614
       },
-      "tamScore": 39.41,
+      "tamScore": 39.3,
       "moatScore": 26.35,
       "operatingMarginTrendScore": 62.26,
       "grossMarginTrendScore": 27.24,
@@ -44265,9 +44265,9 @@
         "rawScore": 0.01825245106989085
       },
       "tamScore": 15.49,
-      "moatScore": 60.14,
+      "moatScore": 60.25,
       "operatingMarginTrendScore": 3.92,
-      "grossMarginTrendScore": 69.34,
+      "grossMarginTrendScore": 69.46,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -44448,7 +44448,7 @@
         "g03": 0.0070509238665793506,
         "rawScore": 0.0070509238665793506
       },
-      "tamScore": 42.04,
+      "tamScore": 41.94,
       "moatScore": 66.09,
       "operatingMarginTrendScore": 61.25,
       "grossMarginTrendScore": 56.13,
@@ -44860,7 +44860,7 @@
         "g03": -0.008752724319968319,
         "rawScore": -0.007022374524123397
       },
-      "tamScore": 46.15,
+      "tamScore": 46.05,
       "moatScore": 23.6,
       "operatingMarginTrendScore": 23.4,
       "grossMarginTrendScore": 29.13,
@@ -46256,7 +46256,7 @@
       "tamScore": 49.95,
       "moatScore": 70.45,
       "operatingMarginTrendScore": 65.17,
-      "grossMarginTrendScore": 76.77,
+      "grossMarginTrendScore": 76.89,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -46642,7 +46642,7 @@
       "tamScore": 66.28,
       "moatScore": 9.39,
       "operatingMarginTrendScore": 11.31,
-      "grossMarginTrendScore": 73.7,
+      "grossMarginTrendScore": 73.82,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -47181,8 +47181,8 @@
         "rawScore": 0.0025312784966283587
       },
       "tamScore": 68.81,
-      "moatScore": 63.0,
-      "operatingMarginTrendScore": 57.67,
+      "moatScore": 63.12,
+      "operatingMarginTrendScore": 57.78,
       "grossMarginTrendScore": 48.58,
       "moatSource": "operatingMargin",
       "error": null,
@@ -48155,9 +48155,9 @@
         "rawScore": 0.016982184784257316
       },
       "tamScore": 73.45,
-      "moatScore": 58.53,
+      "moatScore": 58.65,
       "operatingMarginTrendScore": 85.67,
-      "grossMarginTrendScore": 67.69,
+      "grossMarginTrendScore": 67.81,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -48525,7 +48525,7 @@
       "tamScore": 63.65,
       "moatScore": 68.96,
       "operatingMarginTrendScore": 82.53,
-      "grossMarginTrendScore": 76.3,
+      "grossMarginTrendScore": 76.42,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -48725,7 +48725,7 @@
         "rawScore": -0.014220936910649573
       },
       "tamScore": 64.07,
-      "moatScore": 58.42,
+      "moatScore": 58.53,
       "operatingMarginTrendScore": 53.53,
       "grossMarginTrendScore": 21.23,
       "moatSource": "operatingMargin",
@@ -49831,7 +49831,7 @@
         "g03": null,
         "rawScore": -0.05707366901698063
       },
-      "tamScore": 47.0,
+      "tamScore": 46.89,
       "moatScore": 8.13,
       "operatingMarginTrendScore": 67.08,
       "grossMarginTrendScore": 6.6,
@@ -50787,7 +50787,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 48.68,
+      "tamScore": 48.58,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -51073,7 +51073,7 @@
         "g03": 0.012679385323505432,
         "rawScore": 0.011666402205976922
       },
-      "tamScore": 44.78,
+      "tamScore": 44.68,
       "moatScore": 31.27,
       "operatingMarginTrendScore": 30.12,
       "grossMarginTrendScore": 62.15,
@@ -55280,7 +55280,7 @@
       "tamScore": 70.71,
       "moatScore": 81.56,
       "operatingMarginTrendScore": 76.15,
-      "grossMarginTrendScore": 76.65,
+      "grossMarginTrendScore": 76.77,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -55829,7 +55829,7 @@
         "g03": -0.057752615492104725,
         "rawScore": -0.03126217764260024
       },
-      "tamScore": 47.52,
+      "tamScore": 47.42,
       "moatScore": 30.7,
       "operatingMarginTrendScore": 29.56,
       "grossMarginTrendScore": 11.91,
@@ -56016,7 +56016,7 @@
       "tamScore": 6.85,
       "moatScore": 66.9,
       "operatingMarginTrendScore": 62.49,
-      "grossMarginTrendScore": 77.12,
+      "grossMarginTrendScore": 77.24,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -56200,7 +56200,7 @@
       "tamScore": 61.01,
       "moatScore": 49.83,
       "operatingMarginTrendScore": 45.91,
-      "grossMarginTrendScore": 73.11,
+      "grossMarginTrendScore": 73.23,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -56483,7 +56483,7 @@
         "g03": null,
         "rawScore": -0.02147333186537767
       },
-      "tamScore": 44.68,
+      "tamScore": 44.57,
       "moatScore": 17.53,
       "operatingMarginTrendScore": 26.32,
       "grossMarginTrendScore": 16.75,
@@ -57035,7 +57035,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 46.68,
+      "tamScore": 46.58,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -58064,7 +58064,7 @@
         "g03": 0.009405632686673382,
         "rawScore": 0.002886967101257453
       },
-      "tamScore": 38.78,
+      "tamScore": 38.67,
       "moatScore": 92.1,
       "operatingMarginTrendScore": 88.24,
       "grossMarginTrendScore": 49.06,
@@ -58186,7 +58186,7 @@
       },
       "tamScore": 0.95,
       "moatScore": 80.99,
-      "operatingMarginTrendScore": 59.69,
+      "operatingMarginTrendScore": 59.8,
       "grossMarginTrendScore": 86.67,
       "moatSource": "grossMargin",
       "error": null,
@@ -59040,10 +59040,10 @@
         "g03": -0.0062789779283857206,
         "rawScore": 0.016139640321033617
       },
-      "tamScore": 47.73,
+      "tamScore": 47.63,
       "moatScore": 77.55,
       "operatingMarginTrendScore": 72.12,
-      "grossMarginTrendScore": 66.98,
+      "grossMarginTrendScore": 67.1,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -59224,7 +59224,7 @@
         "g03": 0.011160953654873351,
         "rawScore": 0.004990626589063385
       },
-      "tamScore": 42.78,
+      "tamScore": 42.68,
       "moatScore": 47.65,
       "operatingMarginTrendScore": 43.56,
       "grossMarginTrendScore": 52.95,
@@ -59813,9 +59813,9 @@
         "rawScore": 0.020838472310124423
       },
       "tamScore": 67.23,
-      "moatScore": 61.97,
-      "operatingMarginTrendScore": 57.78,
-      "grossMarginTrendScore": 70.64,
+      "moatScore": 62.08,
+      "operatingMarginTrendScore": 57.89,
+      "grossMarginTrendScore": 70.75,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -62043,8 +62043,8 @@
         "rawScore": -0.022642617694403545
       },
       "tamScore": 18.76,
-      "moatScore": 63.23,
-      "operatingMarginTrendScore": 58.01,
+      "moatScore": 63.34,
+      "operatingMarginTrendScore": 58.12,
       "grossMarginTrendScore": 16.04,
       "moatSource": "operatingMargin",
       "error": null,
@@ -62715,9 +62715,9 @@
         "rawScore": 0.01793541805512555
       },
       "tamScore": 72.18,
-      "moatScore": 59.68,
+      "moatScore": 59.79,
       "operatingMarginTrendScore": 28.78,
-      "grossMarginTrendScore": 68.63,
+      "grossMarginTrendScore": 68.75,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -63082,7 +63082,7 @@
         "g03": 0.0034236675700090036,
         "rawScore": 0.0048129604921341666
       },
-      "tamScore": 39.09,
+      "tamScore": 38.99,
       "moatScore": 37.23,
       "operatingMarginTrendScore": 35.05,
       "grossMarginTrendScore": 52.59,
@@ -63635,9 +63635,9 @@
         "rawScore": 0.018792711706057917
       },
       "tamScore": 61.12,
-      "moatScore": 60.48,
+      "moatScore": 60.6,
       "operatingMarginTrendScore": 6.38,
-      "grossMarginTrendScore": 69.58,
+      "grossMarginTrendScore": 69.69,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -63818,7 +63818,7 @@
         "g03": 0.004146145497847864,
         "rawScore": 0.005700519299246332
       },
-      "tamScore": 38.99,
+      "tamScore": 38.88,
       "moatScore": 32.42,
       "operatingMarginTrendScore": 31.35,
       "grossMarginTrendScore": 54.6,
@@ -63923,7 +63923,7 @@
       "tamScore": 65.54,
       "moatScore": 67.01,
       "operatingMarginTrendScore": 62.6,
-      "grossMarginTrendScore": 66.75,
+      "grossMarginTrendScore": 66.86,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -64107,7 +64107,7 @@
       "tamScore": 15.17,
       "moatScore": 68.73,
       "operatingMarginTrendScore": 63.94,
-      "grossMarginTrendScore": 71.82,
+      "grossMarginTrendScore": 71.93,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -64325,9 +64325,9 @@
         "rawScore": 0.031102561252624897
       },
       "tamScore": 27.71,
-      "moatScore": 60.02,
+      "moatScore": 60.14,
       "operatingMarginTrendScore": 54.87,
-      "grossMarginTrendScore": 76.42,
+      "grossMarginTrendScore": 76.53,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -64915,7 +64915,7 @@
       "tamScore": 50.37,
       "moatScore": 92.33,
       "operatingMarginTrendScore": 88.58,
-      "grossMarginTrendScore": 70.99,
+      "grossMarginTrendScore": 71.11,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -66327,7 +66327,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 40.25,
+      "tamScore": 40.15,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -70329,7 +70329,7 @@
         "rawScore": 0.005551074779162619
       },
       "tamScore": 36.78,
-      "moatScore": 60.6,
+      "moatScore": 60.71,
       "operatingMarginTrendScore": 55.32,
       "grossMarginTrendScore": 54.13,
       "moatSource": "operatingMargin",
@@ -70512,7 +70512,7 @@
         "g03": -0.019348331787537865,
         "rawScore": -0.013926828051339097
       },
-      "tamScore": 41.73,
+      "tamScore": 41.62,
       "moatScore": 36.88,
       "operatingMarginTrendScore": 34.83,
       "grossMarginTrendScore": 21.82,
@@ -72575,7 +72575,7 @@
       "tamScore": 87.67,
       "moatScore": 76.06,
       "operatingMarginTrendScore": 70.77,
-      "grossMarginTrendScore": 66.16,
+      "grossMarginTrendScore": 66.27,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -72958,7 +72958,7 @@
         "g03": 0.00041854745827946127,
         "rawScore": 0.004027642571989306
       },
-      "tamScore": 41.62,
+      "tamScore": 41.52,
       "moatScore": 44.67,
       "operatingMarginTrendScore": 60.47,
       "grossMarginTrendScore": 51.18,
@@ -73510,7 +73510,7 @@
         "g03": 0.05876951121755156,
         "rawScore": 0.04244893639166552
       },
-      "tamScore": 48.58,
+      "tamScore": 48.47,
       "moatScore": 77.66,
       "operatingMarginTrendScore": 72.23,
       "grossMarginTrendScore": 83.25,
@@ -73878,7 +73878,7 @@
         "g03": 0.003674283479413898,
         "rawScore": 0.005302038789955882
       },
-      "tamScore": 48.05,
+      "tamScore": 47.95,
       "moatScore": 39.06,
       "operatingMarginTrendScore": 36.51,
       "grossMarginTrendScore": 53.66,
@@ -74616,7 +74616,7 @@
       },
       "tamScore": 11.91,
       "moatScore": 74.57,
-      "operatingMarginTrendScore": 58.68,
+      "operatingMarginTrendScore": 58.79,
       "grossMarginTrendScore": 82.9,
       "moatSource": "grossMargin",
       "error": null,
@@ -74799,7 +74799,7 @@
         "rawScore": 0.010707986215839337
       },
       "tamScore": 25.08,
-      "moatScore": 57.39,
+      "moatScore": 57.5,
       "operatingMarginTrendScore": 52.3,
       "grossMarginTrendScore": 60.97,
       "moatSource": "operatingMargin",
@@ -75351,9 +75351,9 @@
         "rawScore": 0.016667302787612748
       },
       "tamScore": 68.07,
-      "moatScore": 57.96,
+      "moatScore": 58.08,
       "operatingMarginTrendScore": 79.17,
-      "grossMarginTrendScore": 67.33,
+      "grossMarginTrendScore": 67.45,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -76453,7 +76453,7 @@
       "tamScore": 12.01,
       "moatScore": 52.12,
       "operatingMarginTrendScore": 47.82,
-      "grossMarginTrendScore": 67.45,
+      "grossMarginTrendScore": 67.57,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -76819,7 +76819,7 @@
         "rawScore": 0.010662751593951308
       },
       "tamScore": 63.96,
-      "moatScore": 57.16,
+      "moatScore": 57.27,
       "operatingMarginTrendScore": 52.07,
       "grossMarginTrendScore": 60.85,
       "moatSource": "operatingMargin",
@@ -78226,7 +78226,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 39.73,
+      "tamScore": 39.62,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -78697,7 +78697,7 @@
         "rawScore": 0.0016526476171870752
       },
       "tamScore": 89.46,
-      "moatScore": 59.91,
+      "moatScore": 60.02,
       "operatingMarginTrendScore": 54.54,
       "grossMarginTrendScore": 46.58,
       "moatSource": "operatingMargin",
@@ -78880,7 +78880,7 @@
         "g03": 0.0730170027187344,
         "rawScore": 0.057385955734646055
       },
-      "tamScore": 45.84,
+      "tamScore": 45.73,
       "moatScore": 85.11,
       "operatingMarginTrendScore": 80.18,
       "grossMarginTrendScore": 86.44,
@@ -79065,8 +79065,8 @@
         "rawScore": -0.030937970073593495
       },
       "tamScore": 36.35,
-      "moatScore": 64.03,
-      "operatingMarginTrendScore": 59.01,
+      "moatScore": 64.15,
+      "operatingMarginTrendScore": 59.13,
       "grossMarginTrendScore": 12.26,
       "moatSource": "operatingMargin",
       "error": null,
@@ -79434,7 +79434,7 @@
       },
       "tamScore": 85.35,
       "moatScore": 51.78,
-      "operatingMarginTrendScore": 57.56,
+      "operatingMarginTrendScore": 57.67,
       "grossMarginTrendScore": 59.55,
       "moatSource": "grossMargin",
       "error": null,
@@ -79616,7 +79616,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 40.78,
+      "tamScore": 40.67,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -80573,9 +80573,9 @@
         "rawScore": 0.02194218481356336
       },
       "tamScore": 95.57,
-      "moatScore": 62.89,
+      "moatScore": 63.0,
       "operatingMarginTrendScore": 39.87,
-      "grossMarginTrendScore": 71.23,
+      "grossMarginTrendScore": 71.34,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -81846,8 +81846,8 @@
         "rawScore": -0.015982488513682114
       },
       "tamScore": 33.72,
-      "moatScore": 60.94,
-      "operatingMarginTrendScore": 55.77,
+      "moatScore": 61.05,
+      "operatingMarginTrendScore": 55.88,
       "grossMarginTrendScore": 20.05,
       "moatSource": "operatingMargin",
       "error": null,
@@ -81947,7 +81947,7 @@
         "g03": 0.03347221553643931,
         "rawScore": 0.007792978329480043
       },
-      "tamScore": 45.52,
+      "tamScore": 45.42,
       "moatScore": 33.79,
       "operatingMarginTrendScore": 32.36,
       "grossMarginTrendScore": 56.84,
@@ -82315,7 +82315,7 @@
         "g03": 0.06335495153266474,
         "rawScore": 0.04013381926987814
       },
-      "tamScore": 47.84,
+      "tamScore": 47.73,
       "moatScore": 75.95,
       "operatingMarginTrendScore": 70.55,
       "grossMarginTrendScore": 82.31,
@@ -83797,7 +83797,7 @@
         "g03": -0.002189336748748577,
         "rawScore": 0.002298858630787012
       },
-      "tamScore": 39.52,
+      "tamScore": 39.41,
       "moatScore": 39.18,
       "operatingMarginTrendScore": 36.62,
       "grossMarginTrendScore": 47.88,
@@ -85106,7 +85106,7 @@
       "tamScore": 7.59,
       "moatScore": 25.43,
       "operatingMarginTrendScore": 25.31,
-      "grossMarginTrendScore": 69.81,
+      "grossMarginTrendScore": 69.93,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -87704,7 +87704,7 @@
         "g03": -0.030688053065310084,
         "rawScore": -0.02216681678552474
       },
-      "tamScore": 44.57,
+      "tamScore": 44.47,
       "moatScore": 44.56,
       "operatingMarginTrendScore": 41.32,
       "grossMarginTrendScore": 16.39,
@@ -88175,9 +88175,9 @@
         "rawScore": 0.016382079013238182
       },
       "tamScore": 56.38,
-      "moatScore": 63.12,
-      "operatingMarginTrendScore": 57.89,
-      "grossMarginTrendScore": 67.1,
+      "moatScore": 63.23,
+      "operatingMarginTrendScore": 58.01,
+      "grossMarginTrendScore": 67.22,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -89187,7 +89187,7 @@
       "tamScore": 51.84,
       "moatScore": 69.99,
       "operatingMarginTrendScore": 64.95,
-      "grossMarginTrendScore": 74.53,
+      "grossMarginTrendScore": 74.65,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -90329,7 +90329,7 @@
       "tamScore": 77.24,
       "moatScore": 78.12,
       "operatingMarginTrendScore": 72.56,
-      "grossMarginTrendScore": 73.23,
+      "grossMarginTrendScore": 73.35,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -92130,17 +92130,6 @@
       "error": null,
       "quarterlyHistory": [
         {
-          "date": "2023-11-30",
-          "calendarYear": "2023",
-          "fiscalYear": "2024",
-          "period": "Q2",
-          "revenue": 1258000000.0,
-          "operatingIncome": 506200000.0,
-          "grossProfit": 893800000.0,
-          "operatingMargin": 0.4023847376788553,
-          "grossMargin": 0.7104928457869634
-        },
-        {
           "date": "2024-02-29",
           "calendarYear": "2024",
           "fiscalYear": "2024",
@@ -92260,6 +92249,17 @@
           "grossProfit": 1200000000.0,
           "operatingMargin": 0.3849172286940527,
           "grossMargin": 0.7357449417535254
+        },
+        {
+          "date": "2026-11-30",
+          "calendarYear": "2026",
+          "fiscalYear": "2027",
+          "period": "Q2",
+          "revenue": 1626000000.0,
+          "operatingIncome": 573800000.0,
+          "grossProfit": 1191000000.0,
+          "operatingMargin": 0.35289052890528905,
+          "grossMargin": 0.7324723247232472
         }
       ],
       "quarterlyHistoryCurrency": "USD",
@@ -92490,7 +92490,7 @@
         "g03": null,
         "rawScore": 0.014075932783488843
       },
-      "tamScore": 38.67,
+      "tamScore": 38.57,
       "moatScore": 55.9,
       "operatingMarginTrendScore": 76.48,
       "grossMarginTrendScore": 64.74,
@@ -92675,9 +92675,9 @@
         "rawScore": 0.021697375491438593
       },
       "tamScore": 98.0,
-      "moatScore": 62.54,
+      "moatScore": 62.66,
       "operatingMarginTrendScore": 99.1,
-      "grossMarginTrendScore": 71.11,
+      "grossMarginTrendScore": 71.23,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -93042,7 +93042,7 @@
         "g03": 0.008455966133754211,
         "rawScore": 0.004114078142868316
       },
-      "tamScore": 47.95,
+      "tamScore": 47.84,
       "moatScore": 50.74,
       "operatingMarginTrendScore": 46.92,
       "grossMarginTrendScore": 51.3,
@@ -93796,9 +93796,9 @@
         "g03": -0.005484434754926659,
         "rawScore": -0.003294381062190185
       },
-      "tamScore": 43.62,
-      "moatScore": 62.08,
-      "operatingMarginTrendScore": 56.77,
+      "tamScore": 43.52,
+      "moatScore": 62.2,
+      "operatingMarginTrendScore": 56.89,
       "grossMarginTrendScore": 35.26,
       "moatSource": "operatingMargin",
       "error": null,
@@ -94351,7 +94351,7 @@
       "tamScore": 72.39,
       "moatScore": 68.04,
       "operatingMarginTrendScore": 94.62,
-      "grossMarginTrendScore": 75.71,
+      "grossMarginTrendScore": 75.83,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -95002,7 +95002,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 44.15,
+      "tamScore": 44.05,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -95472,7 +95472,7 @@
         "g03": -0.005837673612796412,
         "rawScore": -0.004166631034375387
       },
-      "tamScore": 42.89,
+      "tamScore": 42.78,
       "moatScore": 35.74,
       "operatingMarginTrendScore": 33.71,
       "grossMarginTrendScore": 33.02,
@@ -97905,7 +97905,7 @@
         "g03": null,
         "rawScore": -0.08214297739286791
       },
-      "tamScore": 45.31,
+      "tamScore": 45.21,
       "moatScore": 5.27,
       "operatingMarginTrendScore": 94.85,
       "grossMarginTrendScore": 4.25,
@@ -99001,7 +99001,7 @@
       },
       "tamScore": 57.32,
       "moatScore": 50.86,
-      "operatingMarginTrendScore": 58.9,
+      "operatingMarginTrendScore": 59.01,
       "grossMarginTrendScore": 58.14,
       "moatSource": "grossMargin",
       "error": null,
@@ -100024,7 +100024,7 @@
       "tamScore": 80.61,
       "moatScore": 88.89,
       "operatingMarginTrendScore": 84.55,
-      "grossMarginTrendScore": 75.12,
+      "grossMarginTrendScore": 75.24,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -100223,7 +100223,7 @@
         "g03": -0.0021378032707295436,
         "rawScore": -0.006244183462319157
       },
-      "tamScore": 46.79,
+      "tamScore": 46.68,
       "moatScore": 25.09,
       "operatingMarginTrendScore": 24.86,
       "grossMarginTrendScore": 30.66,
@@ -101714,7 +101714,7 @@
         "rawScore": 0.003464492741337727
       },
       "tamScore": 11.59,
-      "moatScore": 59.11,
+      "moatScore": 59.22,
       "operatingMarginTrendScore": 53.86,
       "grossMarginTrendScore": 50.12,
       "moatSource": "operatingMargin",
@@ -102607,7 +102607,7 @@
         "g03": -0.00950742946835359,
         "rawScore": -0.0010856556102288523
       },
-      "tamScore": 42.47,
+      "tamScore": 42.36,
       "moatScore": 37.34,
       "operatingMarginTrendScore": 35.27,
       "grossMarginTrendScore": 41.16,
@@ -102792,7 +102792,7 @@
         "rawScore": null
       },
       "tamScore": 15.07,
-      "moatScore": 58.76,
+      "moatScore": 58.88,
       "operatingMarginTrendScore": 53.64,
       "grossMarginTrendScore": null,
       "moatSource": "operatingMargin",
@@ -103364,7 +103364,7 @@
       "tamScore": 91.89,
       "moatScore": 78.24,
       "operatingMarginTrendScore": 72.68,
-      "grossMarginTrendScore": 71.7,
+      "grossMarginTrendScore": 71.82,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -104098,9 +104098,9 @@
         "rawScore": 0.02340429402530895
       },
       "tamScore": 49.84,
-      "moatScore": 59.22,
+      "moatScore": 59.34,
       "operatingMarginTrendScore": 53.98,
-      "grossMarginTrendScore": 71.93,
+      "grossMarginTrendScore": 72.05,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -105610,8 +105610,8 @@
         "rawScore": 0.012835801510945467
       },
       "tamScore": 12.22,
-      "moatScore": 63.57,
-      "operatingMarginTrendScore": 58.34,
+      "moatScore": 63.69,
+      "operatingMarginTrendScore": 58.45,
       "grossMarginTrendScore": 63.33,
       "moatSource": "operatingMargin",
       "error": null,
@@ -106438,7 +106438,7 @@
       "tamScore": 81.24,
       "moatScore": 34.14,
       "operatingMarginTrendScore": 32.59,
-      "grossMarginTrendScore": 67.92,
+      "grossMarginTrendScore": 68.04,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -106988,8 +106988,8 @@
         "rawScore": -0.0026651371077944215
       },
       "tamScore": 57.11,
-      "moatScore": 61.51,
-      "operatingMarginTrendScore": 56.33,
+      "moatScore": 61.63,
+      "operatingMarginTrendScore": 56.44,
       "grossMarginTrendScore": 37.15,
       "moatSource": "operatingMargin",
       "error": null,
@@ -107708,7 +107708,7 @@
         "g03": -0.013843993656455056,
         "rawScore": -0.011638948187531247
       },
-      "tamScore": 47.31,
+      "tamScore": 47.21,
       "moatScore": 40.21,
       "operatingMarginTrendScore": 37.63,
       "grossMarginTrendScore": 23.58,
@@ -109037,7 +109037,7 @@
       "tamScore": 97.89,
       "moatScore": 76.17,
       "operatingMarginTrendScore": 70.88,
-      "grossMarginTrendScore": 70.17,
+      "grossMarginTrendScore": 70.28,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -109435,9 +109435,9 @@
         "rawScore": 0.017061736059163723
       },
       "tamScore": 88.62,
-      "moatScore": 58.65,
+      "moatScore": 58.76,
       "operatingMarginTrendScore": 78.05,
-      "grossMarginTrendScore": 67.81,
+      "grossMarginTrendScore": 67.92,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -110530,7 +110530,7 @@
       "tamScore": 69.13,
       "moatScore": 74.46,
       "operatingMarginTrendScore": 69.09,
-      "grossMarginTrendScore": 66.63,
+      "grossMarginTrendScore": 66.75,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -110714,7 +110714,7 @@
       "tamScore": 59.11,
       "moatScore": 66.32,
       "operatingMarginTrendScore": 61.48,
-      "grossMarginTrendScore": 68.4,
+      "grossMarginTrendScore": 68.51,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -111183,7 +111183,7 @@
       },
       "tamScore": 84.72,
       "moatScore": 7.9,
-      "operatingMarginTrendScore": 57.0,
+      "operatingMarginTrendScore": 57.11,
       "grossMarginTrendScore": 6.37,
       "moatSource": "grossMargin",
       "error": null,
@@ -112007,7 +112007,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 46.05,
+      "tamScore": 45.94,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -112110,9 +112110,9 @@
         "rawScore": 0.021175879062855733
       },
       "tamScore": 78.82,
-      "moatScore": 63.69,
-      "operatingMarginTrendScore": 58.45,
-      "grossMarginTrendScore": 70.87,
+      "moatScore": 63.8,
+      "operatingMarginTrendScore": 58.57,
+      "grossMarginTrendScore": 70.99,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -112783,7 +112783,7 @@
       },
       "tamScore": 6.53,
       "moatScore": 3.32,
-      "operatingMarginTrendScore": 56.55,
+      "operatingMarginTrendScore": 56.66,
       "grossMarginTrendScore": 2.83,
       "moatSource": "grossMargin",
       "error": null,
@@ -113051,9 +113051,9 @@
         "rawScore": 0.020789965192341137
       },
       "tamScore": 30.87,
-      "moatScore": 61.86,
+      "moatScore": 61.97,
       "operatingMarginTrendScore": 79.4,
-      "grossMarginTrendScore": 70.52,
+      "grossMarginTrendScore": 70.64,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -115110,7 +115110,7 @@
         "g03": 0.01557534708611752,
         "rawScore": 0.009029798381308528
       },
-      "tamScore": 38.57,
+      "tamScore": 38.46,
       "moatScore": 45.7,
       "operatingMarginTrendScore": 41.66,
       "grossMarginTrendScore": 58.02,
@@ -115663,8 +115663,8 @@
         "rawScore": 0.0017251928724477728
       },
       "tamScore": 30.35,
-      "moatScore": 62.77,
-      "operatingMarginTrendScore": 57.45,
+      "moatScore": 62.89,
+      "operatingMarginTrendScore": 57.56,
       "grossMarginTrendScore": 46.7,
       "moatSource": "operatingMargin",
       "error": null,
@@ -116301,8 +116301,8 @@
         "g03": 0.010453260685039711,
         "rawScore": 0.006800430292494913
       },
-      "tamScore": 43.31,
-      "moatScore": 57.85,
+      "tamScore": 43.2,
+      "moatScore": 57.96,
       "operatingMarginTrendScore": 52.97,
       "grossMarginTrendScore": 55.78,
       "moatSource": "operatingMargin",
@@ -116488,7 +116488,7 @@
       "tamScore": 63.86,
       "moatScore": 92.67,
       "operatingMarginTrendScore": 88.91,
-      "grossMarginTrendScore": 68.75,
+      "grossMarginTrendScore": 68.87,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -117139,9 +117139,9 @@
         "g03": 0.002911538318766227,
         "rawScore": 0.00117698780394207
       },
-      "tamScore": 42.36,
-      "moatScore": 63.92,
-      "operatingMarginTrendScore": 58.79,
+      "tamScore": 42.26,
+      "moatScore": 64.03,
+      "operatingMarginTrendScore": 58.9,
       "grossMarginTrendScore": 45.28,
       "moatSource": "operatingMargin",
       "error": null,
@@ -117326,7 +117326,7 @@
       "tamScore": 22.23,
       "moatScore": 4.24,
       "operatingMarginTrendScore": 7.17,
-      "grossMarginTrendScore": 70.05,
+      "grossMarginTrendScore": 70.17,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -118417,8 +118417,8 @@
         "g03": 0.0070594469339762544,
         "rawScore": 0.005024759909158431
       },
-      "tamScore": 39.3,
-      "moatScore": 57.27,
+      "tamScore": 39.2,
+      "moatScore": 57.39,
       "operatingMarginTrendScore": 52.18,
       "grossMarginTrendScore": 53.07,
       "moatSource": "operatingMargin",
@@ -118721,8 +118721,8 @@
         "g03": 0.010690684042549248,
         "rawScore": 0.011018295340382827
       },
-      "tamScore": 43.94,
-      "moatScore": 57.5,
+      "tamScore": 43.84,
+      "moatScore": 57.62,
       "operatingMarginTrendScore": 52.63,
       "grossMarginTrendScore": 61.32,
       "moatSource": "operatingMargin",
@@ -118906,8 +118906,8 @@
         "rawScore": -0.0009168110351477137
       },
       "tamScore": 35.3,
-      "moatScore": 60.71,
-      "operatingMarginTrendScore": 55.54,
+      "moatScore": 60.82,
+      "operatingMarginTrendScore": 55.66,
       "grossMarginTrendScore": 41.39,
       "moatSource": "operatingMargin",
       "error": null,
@@ -119090,8 +119090,8 @@
         "rawScore": 0.006083124552301344
       },
       "tamScore": 67.54,
-      "moatScore": 64.26,
-      "operatingMarginTrendScore": 59.24,
+      "moatScore": 64.38,
+      "operatingMarginTrendScore": 59.35,
       "grossMarginTrendScore": 55.19,
       "moatSource": "operatingMargin",
       "error": null,
@@ -119846,7 +119846,7 @@
       "tamScore": 58.9,
       "moatScore": 71.48,
       "operatingMarginTrendScore": 66.29,
-      "grossMarginTrendScore": 69.93,
+      "grossMarginTrendScore": 70.05,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -120027,8 +120027,8 @@
         "g03": 0.02648950366849062,
         "rawScore": 0.015096126742240807
       },
-      "tamScore": 39.62,
-      "moatScore": 58.08,
+      "tamScore": 39.52,
+      "moatScore": 58.19,
       "operatingMarginTrendScore": 53.19,
       "grossMarginTrendScore": 65.8,
       "moatSource": "operatingMargin",
@@ -121288,9 +121288,9 @@
         "rawScore": 0.015520668550931472
       },
       "tamScore": 6.22,
-      "moatScore": 56.82,
+      "moatScore": 56.93,
       "operatingMarginTrendScore": 15.01,
-      "grossMarginTrendScore": 66.27,
+      "grossMarginTrendScore": 66.39,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -121489,7 +121489,7 @@
         "g03": null,
         "rawScore": 0.011652735504133371
       },
-      "tamScore": 43.1,
+      "tamScore": 42.99,
       "moatScore": 53.61,
       "operatingMarginTrendScore": 70.1,
       "grossMarginTrendScore": 62.03,
@@ -122225,10 +122225,10 @@
         "g03": 0.036718000179046195,
         "rawScore": 0.018204306933827467
       },
-      "tamScore": 46.89,
+      "tamScore": 46.79,
       "moatScore": 35.85,
       "operatingMarginTrendScore": 33.93,
-      "grossMarginTrendScore": 69.1,
+      "grossMarginTrendScore": 69.22,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -123769,7 +123769,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 43.73,
+      "tamScore": 43.62,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -125499,7 +125499,7 @@
       "tamScore": 52.9,
       "moatScore": 74.23,
       "operatingMarginTrendScore": 68.87,
-      "grossMarginTrendScore": 68.99,
+      "grossMarginTrendScore": 69.1,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -127872,9 +127872,9 @@
         "rawScore": 0.019003667072116537
       },
       "tamScore": 20.65,
-      "moatScore": 60.82,
-      "operatingMarginTrendScore": 55.66,
-      "grossMarginTrendScore": 69.69,
+      "moatScore": 60.94,
+      "operatingMarginTrendScore": 55.77,
+      "grossMarginTrendScore": 69.81,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -128715,7 +128715,7 @@
         "g03": null,
         "rawScore": -0.006562664797340579
       },
-      "tamScore": 45.73,
+      "tamScore": 45.63,
       "moatScore": 28.29,
       "operatingMarginTrendScore": 34.04,
       "grossMarginTrendScore": 29.72,
@@ -129124,7 +129124,7 @@
       "tamScore": 32.46,
       "moatScore": 66.21,
       "operatingMarginTrendScore": 61.37,
-      "grossMarginTrendScore": 76.89,
+      "grossMarginTrendScore": 77.0,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -129673,7 +129673,7 @@
         "g03": -0.029580093216849512,
         "rawScore": -0.02206847510380256
       },
-      "tamScore": 45.42,
+      "tamScore": 45.31,
       "moatScore": 10.31,
       "operatingMarginTrendScore": 12.21,
       "grossMarginTrendScore": 16.51,
@@ -131272,7 +131272,7 @@
       "tamScore": 75.66,
       "moatScore": 79.61,
       "operatingMarginTrendScore": 74.02,
-      "grossMarginTrendScore": 71.34,
+      "grossMarginTrendScore": 71.46,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -131840,9 +131840,9 @@
         "rawScore": 0.018768051754554902
       },
       "tamScore": 14.96,
-      "moatScore": 61.74,
-      "operatingMarginTrendScore": 56.66,
-      "grossMarginTrendScore": 69.46,
+      "moatScore": 61.86,
+      "operatingMarginTrendScore": 56.77,
+      "grossMarginTrendScore": 69.58,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -132023,10 +132023,10 @@
         "g03": 0.04622928795789505,
         "rawScore": 0.028217847354222027
       },
-      "tamScore": 45.63,
+      "tamScore": 45.52,
       "moatScore": 68.61,
       "operatingMarginTrendScore": 63.83,
-      "grossMarginTrendScore": 74.29,
+      "grossMarginTrendScore": 74.41,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -133808,7 +133808,7 @@
       "tamScore": 97.58,
       "moatScore": 80.87,
       "operatingMarginTrendScore": 75.48,
-      "grossMarginTrendScore": 75.0,
+      "grossMarginTrendScore": 75.12,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -133907,7 +133907,7 @@
         "g03": 0.01921174931671471,
         "rawScore": 0.0017550669768091592
       },
-      "tamScore": 40.15,
+      "tamScore": 40.04,
       "moatScore": 41.58,
       "operatingMarginTrendScore": 38.86,
       "grossMarginTrendScore": 46.82,
@@ -134009,7 +134009,7 @@
         "g03": -0.02959184341664975,
         "rawScore": -0.024032677293935358
       },
-      "tamScore": 38.88,
+      "tamScore": 38.78,
       "moatScore": 40.78,
       "operatingMarginTrendScore": 38.19,
       "grossMarginTrendScore": 15.92,
@@ -134737,7 +134737,7 @@
       "tamScore": 28.87,
       "moatScore": 66.67,
       "operatingMarginTrendScore": 61.93,
-      "grossMarginTrendScore": 76.53,
+      "grossMarginTrendScore": 76.65,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -136912,7 +136912,7 @@
       "tamScore": 28.03,
       "moatScore": 54.75,
       "operatingMarginTrendScore": 49.94,
-      "grossMarginTrendScore": 73.82,
+      "grossMarginTrendScore": 73.94,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -137278,8 +137278,8 @@
         "rawScore": 0.009177565880765355
       },
       "tamScore": 88.72,
-      "moatScore": 61.05,
-      "operatingMarginTrendScore": 55.88,
+      "moatScore": 61.17,
+      "operatingMarginTrendScore": 55.99,
       "grossMarginTrendScore": 58.37,
       "moatSource": "operatingMargin",
       "error": null,
@@ -138299,10 +138299,10 @@
         "g03": 0.01722878405376449,
         "rawScore": 0.016123291264633254
       },
-      "tamScore": 47.63,
+      "tamScore": 47.52,
       "moatScore": 67.81,
       "operatingMarginTrendScore": 63.16,
-      "grossMarginTrendScore": 66.86,
+      "grossMarginTrendScore": 66.98,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -138668,7 +138668,7 @@
         "rawScore": -0.014035475686568554
       },
       "tamScore": 55.22,
-      "moatScore": 56.7,
+      "moatScore": 56.82,
       "operatingMarginTrendScore": 51.74,
       "grossMarginTrendScore": 21.46,
       "moatSource": "operatingMargin",
@@ -139409,7 +139409,7 @@
         "g03": -0.02694671978493235,
         "rawScore": -0.013998444102357966
       },
-      "tamScore": 40.57,
+      "tamScore": 40.46,
       "moatScore": 24.97,
       "operatingMarginTrendScore": 24.75,
       "grossMarginTrendScore": 21.7,
@@ -140516,7 +140516,7 @@
       "tamScore": 99.16,
       "moatScore": 68.27,
       "operatingMarginTrendScore": 82.75,
-      "grossMarginTrendScore": 75.83,
+      "grossMarginTrendScore": 75.94,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -141609,7 +141609,7 @@
         "g03": null,
         "rawScore": -0.0077045494520561475
       },
-      "tamScore": 41.31,
+      "tamScore": 41.2,
       "moatScore": 42.61,
       "operatingMarginTrendScore": 39.53,
       "grossMarginTrendScore": 28.07,
@@ -142644,7 +142644,7 @@
         "g03": 0.02018745281250317,
         "rawScore": 0.014847003440861324
       },
-      "tamScore": 48.26,
+      "tamScore": 48.16,
       "moatScore": 47.31,
       "operatingMarginTrendScore": 43.11,
       "grossMarginTrendScore": 65.57,
@@ -143884,7 +143884,7 @@
       "tamScore": 32.67,
       "moatScore": 7.79,
       "operatingMarginTrendScore": 10.41,
-      "grossMarginTrendScore": 74.17,
+      "grossMarginTrendScore": 74.29,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -144536,7 +144536,7 @@
         "rawScore": 0.03952710356814648
       },
       "tamScore": 93.78,
-      "moatScore": 59.79,
+      "moatScore": 59.91,
       "operatingMarginTrendScore": 54.42,
       "grossMarginTrendScore": 81.84,
       "moatSource": "operatingMargin",
@@ -144906,7 +144906,7 @@
       "tamScore": 77.03,
       "moatScore": 83.85,
       "operatingMarginTrendScore": 78.5,
-      "grossMarginTrendScore": 67.57,
+      "grossMarginTrendScore": 67.69,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -145088,9 +145088,9 @@
         "rawScore": 0.023506046932364737
       },
       "tamScore": 61.64,
-      "moatScore": 57.04,
+      "moatScore": 57.16,
       "operatingMarginTrendScore": 51.96,
-      "grossMarginTrendScore": 72.05,
+      "grossMarginTrendScore": 72.17,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -145189,9 +145189,9 @@
         "g03": 0.009836638376551132,
         "rawScore": 0.01187884280217789
       },
-      "tamScore": 46.58,
-      "moatScore": 64.38,
-      "operatingMarginTrendScore": 59.35,
+      "tamScore": 46.47,
+      "moatScore": 64.49,
+      "operatingMarginTrendScore": 59.46,
       "grossMarginTrendScore": 62.38,
       "moatSource": "operatingMargin",
       "error": null,
@@ -145557,7 +145557,7 @@
         "g03": null,
         "rawScore": null
       },
-      "tamScore": 41.1,
+      "tamScore": 40.99,
       "moatScore": null,
       "operatingMarginTrendScore": null,
       "grossMarginTrendScore": null,
@@ -145744,7 +145744,7 @@
       "tamScore": 37.93,
       "moatScore": 70.9,
       "operatingMarginTrendScore": 65.73,
-      "grossMarginTrendScore": 73.0,
+      "grossMarginTrendScore": 73.11,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -147147,7 +147147,7 @@
         "g03": 0.013373577088275579,
         "rawScore": 0.011735070578131657
       },
-      "tamScore": 41.94,
+      "tamScore": 41.83,
       "moatScore": 49.48,
       "operatingMarginTrendScore": 45.58,
       "grossMarginTrendScore": 62.26,
@@ -147518,7 +147518,7 @@
       "tamScore": 93.15,
       "moatScore": 69.19,
       "operatingMarginTrendScore": 63.61,
-      "grossMarginTrendScore": 77.0,
+      "grossMarginTrendScore": 77.12,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -148538,7 +148538,7 @@
         "rawScore": 0.006351892142318521
       },
       "tamScore": 63.22,
-      "moatScore": 56.59,
+      "moatScore": 56.7,
       "operatingMarginTrendScore": 51.62,
       "grossMarginTrendScore": 55.42,
       "moatSource": "operatingMargin",
@@ -149825,7 +149825,7 @@
         "g03": 0.0013151091169365664,
         "rawScore": -9.383266340060731e-05
       },
-      "tamScore": 44.47,
+      "tamScore": 44.36,
       "moatScore": 37.46,
       "operatingMarginTrendScore": 35.39,
       "grossMarginTrendScore": 42.92,
@@ -150713,9 +150713,9 @@
         "rawScore": 0.017434041427957275
       },
       "tamScore": 16.75,
-      "moatScore": 58.88,
+      "moatScore": 58.99,
       "operatingMarginTrendScore": 50.39,
-      "grossMarginTrendScore": 68.28,
+      "grossMarginTrendScore": 68.4,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -150999,8 +150999,8 @@
         "rawScore": -0.011811509630516557
       },
       "tamScore": 80.93,
-      "moatScore": 61.17,
-      "operatingMarginTrendScore": 55.99,
+      "moatScore": 61.28,
+      "operatingMarginTrendScore": 56.1,
       "grossMarginTrendScore": 23.35,
       "moatSource": "operatingMargin",
       "error": null,
@@ -151737,7 +151737,7 @@
       "tamScore": 87.25,
       "moatScore": 68.84,
       "operatingMarginTrendScore": 79.96,
-      "grossMarginTrendScore": 76.06,
+      "grossMarginTrendScore": 76.18,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -151921,7 +151921,7 @@
       "tamScore": 77.56,
       "moatScore": 67.24,
       "operatingMarginTrendScore": 61.59,
-      "grossMarginTrendScore": 74.76,
+      "grossMarginTrendScore": 74.88,
       "moatSource": "grossMargin",
       "error": null,
       "quarterlyHistory": [
@@ -153860,7 +153860,7 @@
         "g03": 0.007643010330275368,
         "rawScore": 0.005621209368807614
       },
-      "tamScore": 43.84,
+      "tamScore": 43.73,
       "moatScore": 54.87,
       "operatingMarginTrendScore": 50.06,
       "grossMarginTrendScore": 54.36,
@@ -154229,9 +154229,9 @@
         "rawScore": 0.01727468830844403
       },
       "tamScore": 19.6,
-      "moatScore": 59.45,
+      "moatScore": 59.56,
       "operatingMarginTrendScore": 54.2,
-      "grossMarginTrendScore": 68.16,
+      "grossMarginTrendScore": 68.28,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -154599,7 +154599,7 @@
       "tamScore": 14.44,
       "moatScore": 65.75,
       "operatingMarginTrendScore": 61.03,
-      "grossMarginTrendScore": 75.24,
+      "grossMarginTrendScore": 75.35,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -154965,8 +154965,8 @@
         "rawScore": -0.024545736384521753
       },
       "tamScore": 83.56,
-      "moatScore": 64.15,
-      "operatingMarginTrendScore": 59.13,
+      "moatScore": 64.26,
+      "operatingMarginTrendScore": 59.24,
       "grossMarginTrendScore": 15.57,
       "moatSource": "operatingMargin",
       "error": null,
@@ -155151,7 +155151,7 @@
       "tamScore": 62.28,
       "moatScore": 69.76,
       "operatingMarginTrendScore": 64.73,
-      "grossMarginTrendScore": 73.35,
+      "grossMarginTrendScore": 73.47,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -155332,7 +155332,7 @@
         "g03": 0.021527281555455247,
         "rawScore": 0.014340372846234205
       },
-      "tamScore": 44.89,
+      "tamScore": 44.78,
       "moatScore": 76.75,
       "operatingMarginTrendScore": 71.67,
       "grossMarginTrendScore": 65.21,
@@ -155703,7 +155703,7 @@
       "tamScore": 33.93,
       "moatScore": 73.54,
       "operatingMarginTrendScore": 68.31,
-      "grossMarginTrendScore": 72.64,
+      "grossMarginTrendScore": 72.76,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -157302,7 +157302,7 @@
         "g03": 0.015858433223434054,
         "rawScore": -0.0036831722007656994
       },
-      "tamScore": 46.26,
+      "tamScore": 46.15,
       "moatScore": 33.45,
       "operatingMarginTrendScore": 31.91,
       "grossMarginTrendScore": 33.84,
@@ -157489,7 +157489,7 @@
       "tamScore": 71.13,
       "moatScore": 73.42,
       "operatingMarginTrendScore": 68.09,
-      "grossMarginTrendScore": 70.4,
+      "grossMarginTrendScore": 70.52,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -158038,7 +158038,7 @@
         "g03": -0.008891062374052055,
         "rawScore": -0.0034084726385934004
       },
-      "tamScore": 41.52,
+      "tamScore": 41.41,
       "moatScore": 32.99,
       "operatingMarginTrendScore": 30.68,
       "grossMarginTrendScore": 34.91,
@@ -158222,7 +158222,7 @@
         "g03": 0.004795391940001448,
         "rawScore": 0.007059622494581591
       },
-      "tamScore": 41.83,
+      "tamScore": 41.73,
       "moatScore": 80.53,
       "operatingMarginTrendScore": 75.14,
       "grossMarginTrendScore": 56.25,
@@ -158592,7 +158592,7 @@
       },
       "tamScore": 31.93,
       "moatScore": 97.37,
-      "operatingMarginTrendScore": 58.12,
+      "operatingMarginTrendScore": 58.23,
       "grossMarginTrendScore": 98.47,
       "moatSource": "grossMargin",
       "error": null,
@@ -158774,7 +158774,7 @@
         "g03": -0.007921075536947028,
         "rawScore": 7.162311794376829e-05
       },
-      "tamScore": 46.36,
+      "tamScore": 46.26,
       "moatScore": 38.83,
       "operatingMarginTrendScore": 40.65,
       "grossMarginTrendScore": 43.51,
@@ -160029,10 +160029,10 @@
         "g03": 0.0497133925561164,
         "rawScore": 0.024413147443504472
       },
-      "tamScore": 47.21,
+      "tamScore": 47.1,
       "moatScore": 74.34,
       "operatingMarginTrendScore": 68.98,
-      "grossMarginTrendScore": 72.52,
+      "grossMarginTrendScore": 72.64,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -160214,8 +160214,8 @@
         "rawScore": 0.014714881546137513
       },
       "tamScore": 54.48,
-      "moatScore": 61.4,
-      "operatingMarginTrendScore": 56.22,
+      "moatScore": 61.51,
+      "operatingMarginTrendScore": 56.33,
       "grossMarginTrendScore": 65.33,
       "moatSource": "operatingMargin",
       "error": null,
@@ -160949,10 +160949,10 @@
         "g03": 0.01893772350317202,
         "rawScore": 0.015558534391082296
       },
-      "tamScore": 43.41,
-      "moatScore": 57.73,
+      "tamScore": 43.31,
+      "moatScore": 57.85,
       "operatingMarginTrendScore": 52.86,
-      "grossMarginTrendScore": 66.39,
+      "grossMarginTrendScore": 66.51,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -161317,7 +161317,7 @@
         "g03": -0.2,
         "rawScore": -0.135
       },
-      "tamScore": 39.83,
+      "tamScore": 39.73,
       "moatScore": 2.75,
       "operatingMarginTrendScore": 6.83,
       "grossMarginTrendScore": 2.24,
@@ -162072,7 +162072,7 @@
         "rawScore": -0.0016031961419005446
       },
       "tamScore": 91.15,
-      "moatScore": 58.19,
+      "moatScore": 58.3,
       "operatingMarginTrendScore": 53.3,
       "grossMarginTrendScore": 40.09,
       "moatSource": "operatingMargin",
@@ -162807,7 +162807,7 @@
         "g03": -0.04489449559467773,
         "rawScore": -0.018073226710382934
       },
-      "tamScore": 42.15,
+      "tamScore": 42.04,
       "moatScore": 16.84,
       "operatingMarginTrendScore": 17.69,
       "grossMarginTrendScore": 18.4,
@@ -163145,7 +163145,7 @@
       "tamScore": 33.3,
       "moatScore": 70.1,
       "operatingMarginTrendScore": 65.06,
-      "grossMarginTrendScore": 74.06,
+      "grossMarginTrendScore": 74.17,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -163326,7 +163326,7 @@
         "g03": -0.06420949942170029,
         "rawScore": -0.0725704338463126
       },
-      "tamScore": 43.52,
+      "tamScore": 43.41,
       "moatScore": 5.73,
       "operatingMarginTrendScore": 8.29,
       "grossMarginTrendScore": 4.95,
@@ -163511,9 +163511,9 @@
         "rawScore": 0.029674221961632427
       },
       "tamScore": 11.8,
-      "moatScore": 62.2,
-      "operatingMarginTrendScore": 56.89,
-      "grossMarginTrendScore": 75.47,
+      "moatScore": 62.31,
+      "operatingMarginTrendScore": 57.0,
+      "grossMarginTrendScore": 75.59,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -165675,7 +165675,7 @@
       "tamScore": 78.71,
       "moatScore": 72.28,
       "operatingMarginTrendScore": 66.85,
-      "grossMarginTrendScore": 74.88,
+      "grossMarginTrendScore": 75.0,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -166326,7 +166326,7 @@
         "g03": -0.2,
         "rawScore": -0.135
       },
-      "tamScore": 42.26,
+      "tamScore": 42.15,
       "moatScore": 2.86,
       "operatingMarginTrendScore": 5.38,
       "grossMarginTrendScore": 2.36,
@@ -167584,7 +167584,7 @@
       "tamScore": 74.92,
       "moatScore": 18.56,
       "operatingMarginTrendScore": 19.04,
-      "grossMarginTrendScore": 74.65,
+      "grossMarginTrendScore": 74.76,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -168501,7 +168501,7 @@
         "g03": 0.01623765505294597,
         "rawScore": -0.008833031364667156
       },
-      "tamScore": 48.16,
+      "tamScore": 48.05,
       "moatScore": 26.12,
       "operatingMarginTrendScore": 19.93,
       "grossMarginTrendScore": 27.12,
@@ -169523,7 +169523,7 @@
         "g03": 0.004693476567495636,
         "rawScore": -0.024177902808996805
       },
-      "tamScore": 45.1,
+      "tamScore": 44.99,
       "moatScore": 39.52,
       "operatingMarginTrendScore": 36.95,
       "grossMarginTrendScore": 15.68,
@@ -171248,7 +171248,7 @@
         "g03": 0.008924553955192593,
         "rawScore": -0.013810440602190107
       },
-      "tamScore": 40.36,
+      "tamScore": 40.25,
       "moatScore": 4.47,
       "operatingMarginTrendScore": 7.5,
       "grossMarginTrendScore": 21.93,
@@ -172536,7 +172536,7 @@
         "g03": null,
         "rawScore": -0.004017135425959384
       },
-      "tamScore": 39.94,
+      "tamScore": 39.83,
       "moatScore": 31.96,
       "operatingMarginTrendScore": 39.64,
       "grossMarginTrendScore": 33.37,
@@ -173089,7 +173089,7 @@
         "rawScore": 0.011299120481808228
       },
       "tamScore": 21.39,
-      "moatScore": 59.34,
+      "moatScore": 59.45,
       "operatingMarginTrendScore": 54.09,
       "grossMarginTrendScore": 61.79,
       "moatSource": "operatingMargin",
@@ -174628,7 +174628,7 @@
       "tamScore": 15.81,
       "moatScore": 41.47,
       "operatingMarginTrendScore": 38.75,
-      "grossMarginTrendScore": 72.29,
+      "grossMarginTrendScore": 72.41,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -175016,7 +175016,7 @@
       "tamScore": 67.33,
       "moatScore": 75.49,
       "operatingMarginTrendScore": 69.88,
-      "grossMarginTrendScore": 72.76,
+      "grossMarginTrendScore": 72.88,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -175220,7 +175220,7 @@
       "tamScore": 51.21,
       "moatScore": 56.13,
       "operatingMarginTrendScore": 51.06,
-      "grossMarginTrendScore": 66.51,
+      "grossMarginTrendScore": 66.63,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -175526,7 +175526,7 @@
       "tamScore": 50.9,
       "moatScore": 70.56,
       "operatingMarginTrendScore": 65.29,
-      "grossMarginTrendScore": 75.59,
+      "grossMarginTrendScore": 75.71,
       "moatSource": "operatingMargin",
       "error": null,
       "quarterlyHistory": [
@@ -175625,7 +175625,7 @@
         "g03": 0.013123743132223142,
         "rawScore": 0.01237456933499841
       },
-      "tamScore": 46.47,
+      "tamScore": 46.36,
       "moatScore": 52.92,
       "operatingMarginTrendScore": 48.49,
       "grossMarginTrendScore": 62.97,
