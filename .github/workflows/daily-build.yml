@@ -53,6 +53,12 @@ jobs:
             scripts/build_ranking_model_buys.py \
             scripts/build_insider_trading.py \
             scripts/build_smart_money.py \
+            scripts/build_saturation.py \
+            scripts/build_capital_allocation.py \
+            scripts/build_ownership.py \
+            scripts/data/source_extracts.json \
+            scripts/data/treasury_history_snapshot.json \
+            scripts/data/verified_fred_snapshot.json \
             scripts/update_convictions.py
           do
             if [ ! -f "$f" ]; then
@@ -82,6 +88,26 @@ jobs:
 
       - name: Build macro dimensions
         run: python scripts/build_macro_dimensions.py
+
+      - name: Build capital saturation
+        env:
+          TRIGGER: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          set -e
+          feed=public/data/saturation.json
+          if [[ "$TRIGGER" == "workflow_dispatch" || ! -s "$feed" || ( "$SCHEDULE" == "0 6 * * *" && "$(date -u +%u)" == "1" ) ]]; then
+            if ! python scripts/build_saturation.py --refresh --out "$feed"; then
+              if [[ -s "$feed" ]]; then
+                echo "::warning::Saturation refresh failed. Keeping the previous feed."
+              else
+                echo "::warning::Saturation refresh failed. Building from bundled snapshots."
+                python scripts/build_saturation.py --out "$feed"
+              fi
+            fi
+          else
+            echo "Using the existing saturation feed until the next weekly or manual refresh."
+          fi
 
       - name: Build market scenario dimensions
         run: python scripts/build_market_scenario_dimensions.py
@@ -177,6 +203,8 @@ jobs:
           test -f public/data/macro_dimension_scores.json
           test -f data/macro_anchor_close_prices.csv
           test -f public/data/macro_levels.json
+          test -s public/data/saturation.json
+          python -m json.tool public/data/saturation.json > /dev/null
           test -f public/data/macro_level_metadata.json
           test -f public/data/market_scenario_daily_scores.json
           test -f public/data/universe_scenario_exposures.json
@@ -251,6 +279,7 @@ jobs:
             public/data/macro_dimension_scores.json
             data/macro_anchor_close_prices.csv
             public/data/macro_levels.json
+            public/data/saturation.json
             public/data/macro_level_metadata.json
             public/data/market_scenario_daily_scores.json
             public/data/universe_scenario_exposures.json
@@ -305,6 +334,7 @@ jobs:
             public/data/macro_dimension_scores.json \
             data/macro_anchor_close_prices.csv \
             public/data/macro_levels.json \
+            public/data/saturation.json \
             public/data/macro_level_metadata.json \
             public/data/market_scenario_daily_scores.json \
             public/data/universe_scenario_exposures.json \
